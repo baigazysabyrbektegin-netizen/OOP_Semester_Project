@@ -138,6 +138,15 @@ class MessageExtractorTests(SimpleTestCase):
 class ProjectCatalogTests(SimpleTestCase):
     """Every string marked for translation in the project must have a Russian translation."""
 
+    def test_kyrgyz_catalogue_is_complete(self):
+        from django.conf import settings
+
+        from tracker.management.commands.compile_translations import project_extractor
+
+        catalog = PoCatalog.from_file(settings.BASE_DIR / "locale/ky/LC_MESSAGES/django.po")
+        missing = [f"{m.msgid!r} ({m.source})" for m in project_extractor().missing_from(catalog)]
+        self.assertEqual(missing, [], "Untranslated strings:\n" + "\n".join(missing))
+
     def test_russian_catalogue_is_complete(self):
         from django.conf import settings
 
@@ -156,4 +165,15 @@ class ProjectCatalogTests(SimpleTestCase):
             po_path.with_suffix(".mo").read_bytes(),
             expected,
             "django.mo is out of date: run 'python manage.py compile_translations'.",
+        )
+
+    def test_kyrgyz_compiled_file_is_up_to_date(self):
+        from django.conf import settings
+
+        po_path = settings.BASE_DIR / "locale/ky/LC_MESSAGES/django.po"
+        expected = MoWriter(PoCatalog.from_file(po_path)).to_bytes()
+        self.assertEqual(
+            po_path.with_suffix(".mo").read_bytes(),
+            expected,
+            "Kyrgyz django.mo is out of date: run 'python manage.py compile_translations'.",
         )

@@ -23,7 +23,7 @@ Programming with Python**.
 - **Categories** – Shared default categories (managed by administrators) plus each user's own. Choose a vector icon and colour for each category.
 - **Users and roles** – Register, log in and log out. Regular users only ever see their own data. Administrators get an **Admin panel** (default categories, usage overview) and the Django admin.
 - **UI** – Responsive layout (phone to desktop), light and dark mode, toast messages, confirmation pages before deleting, and clear validation errors.
-- **Languages** – The whole interface is available in **English and Russian**. Switch with the **EN / RU** buttons in the sidebar or the public header; the choice is remembered, and without one the browser's preferred language is used. Dates, plural forms ("1 операция", "5 операций") and error messages follow the chosen language.
+- **Languages** – The whole interface is available in **English, Russian and Kyrgyz**. Switch with the **EN / RU / KY** buttons in the sidebar or the public header; the choice is remembered, and without one the browser's preferred language is used. Dates, plural forms and error messages follow the chosen language.
 
 ## Tech stack
 
@@ -97,19 +97,20 @@ administrator, run `python manage.py createsuperuser`.
 python manage.py test
 ```
 
-There are 149 tests covering models, business rules, OOP behaviour, views,
-access control, search, export and the Russian translation. See
+There are tests covering models, business rules, OOP behaviour, views,
+access control, search, export and the Russian and Kyrgyz translations. See
 [`docs/TEST_RESULTS.md`](docs/TEST_RESULTS.md).
 
 ## Translations
 
-The Russian text lives in `locale/ru/LC_MESSAGES/django.po`. Django's usual
+The Russian and Kyrgyz text lives in `locale/ru/LC_MESSAGES/django.po` and
+`locale/ky/LC_MESSAGES/django.po`. Django's usual
 `makemessages` / `compilemessages` need GNU gettext, which Windows does not
 have, so the project includes its own pure-Python compiler:
 
 ```bash
 # After editing django.po: rebuild django.mo and check that every
-# string marked for translation has a Russian translation.
+# string marked for translation has a Russian and Kyrgyz translation.
 python manage.py compile_translations --check
 ```
 
@@ -154,6 +155,7 @@ users/                  Registration, login/logout, onboarding
 templates/              Django templates (base layout, pages, partials)
 static/                 CSS and JavaScript
 locale/ru/LC_MESSAGES/  Russian translation (django.po and compiled django.mo)
+locale/ky/LC_MESSAGES/  Kyrgyz translation (django.po and compiled django.mo)
 docs/                   OOP report and test results
 ```
 

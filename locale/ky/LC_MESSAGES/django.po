@@ -1,0 +1,1413 @@
+# Kyrgyz translation of the BudgetWise interface.
+#
+# Edit this file, then run: python manage.py compile_translations
+msgid ""
+msgstr ""
+"Project-Id-Version: BudgetWise\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Language"
+msgstr "Тил"
+
+msgid "%(APP_NAME)s – a personal expense and budget tracker."
+msgstr "%(APP_NAME)s – a personal expense and budget tracker."
+
+msgid "Skip to content"
+msgstr "Негизги мазмунга өтүү"
+
+msgid "Main navigation"
+msgstr "Негизги навигация"
+
+msgid "Close menu"
+msgstr "Менюну жабуу"
+
+msgid "Open menu"
+msgstr "Менюну ачуу"
+
+msgid "New transaction"
+msgstr "Жаңы операция"
+
+msgid "Overview"
+msgstr "Көз жүгүртүү"
+
+msgid "Dashboard"
+msgstr "Башкы бет"
+
+msgid "Transactions"
+msgstr "Операциялар"
+
+msgid "Budgets"
+msgstr "Бюджеттер"
+
+msgid "Setup"
+msgstr "Түзөө"
+
+msgid "Accounts"
+msgstr "Эсептер"
+
+msgid "Categories"
+msgstr "Категориялар"
+
+msgid "Administration"
+msgstr "Администрация"
+
+msgid "Admin panel"
+msgstr "Администратор панели"
+
+msgid "Django admin"
+msgstr "Django админкасы"
+
+msgid "View profile for %(name)s"
+msgstr "%(name)s профилин көрүү"
+
+msgid "Administrator"
+msgstr "Администратор"
+
+msgid "Member"
+msgstr "Мүчө"
+
+msgid "Toggle dark mode"
+msgstr "Караңгы режимди күйгүзүү"
+
+msgid "Log out"
+msgstr "Чыгуу"
+
+msgid "Create account"
+msgstr "Аккаунт түзүү"
+
+msgid "Log in"
+msgstr "Кирүү"
+
+msgid "Dismiss"
+msgstr "Жабуу"
+
+msgid "Selected icon"
+msgstr "Тандалган белги"
+
+msgid "Choose a category icon"
+msgstr "Категория белгисин тандаңыз"
+
+msgid "Please fix the highlighted fields below."
+msgstr "Төмөндө белгиленген талааларды оңдоңуз."
+
+msgid "Personal spending ledger"
+msgstr "Жеке чыгымдар китеби"
+
+msgid "Your monthly<br>spending ledger"
+msgstr "Айлык<br>чыгымдар китебиңиз"
+
+msgid "Record what comes in, what goes out, and how much you have left in each budget."
+msgstr "Кирген, чыккан акчаңызды жана ар бир бюджетте канча каражат калганын жазыңыз."
+
+msgid "Create an account"
+msgstr "Create an account"
+
+msgid "Example budget"
+msgstr "Бюджет мисалы"
+
+msgid "November ledger"
+msgstr "Ноябрдагы китеп"
+
+msgid "Category"
+msgstr "Категория"
+
+msgid "Budget"
+msgstr "Бюджет"
+
+msgid "Spent"
+msgstr "Сарпталды"
+
+msgid "Groceries"
+msgstr "Азык-түлүк"
+
+msgid "Eating out"
+msgstr "Сырткы тамактануу"
+
+msgid "Transit"
+msgstr "Жөнгө"
+
+msgid "Budget remaining"
+msgstr "Бюджетте калды"
+
+msgid "Eating out is $12.50 over budget."
+msgstr "Eating out is $12.50 over budget."
+
+msgid "What you can track"
+msgstr "Кандай көрсөткүчтөрдү көзөмөлдөйсүз"
+
+msgid "Account balances"
+msgstr "Эсептеги каражаттар"
+
+msgid "Keep cash, bank accounts, and credit cards in their own currencies."
+msgstr "Накталай акча, банк эсептери жана кредиттик карталарды өз валюталарында сактаңыз."
+
+msgid "Monthly budgets"
+msgstr "Айлык бюджеттер"
+
+msgid "Choose a spending limit for each category and record why you went over."
+msgstr "Ар бир категория үчүн чыгым чегин койгула жана лимиттен канчалык ашканыңыздын себебин жазыңыз."
+
+msgid "Transaction history"
+msgstr "Операциялар тарыхы"
+
+msgid "Find a purchase by category, tag, or date and export the matching entries."
+msgstr "Сатып алууну категория, тег же күн боюнча таап, дал келген жазууларды экспорттаңыз."
+
+msgid "Welcome back"
+msgstr "Кош келиңиз"
+
+msgid "Log in to see your dashboard."
+msgstr "Башкы бетти көрүү үчүн кириңиз."
+
+msgid "New here?"
+msgstr "Бул жерде жаңысызбы?"
+
+msgid "Create your account"
+msgstr "Аккаунтуңузду түзүңүз"
+
+msgid "It takes less than a minute."
+msgstr "Бул бир мүнөттөн аз убакыт талап кылат."
+
+msgid "Already registered?"
+msgstr "Катталгансызбы?"
+
+msgid "My profile"
+msgstr "Менин профилим"
+
+msgid "Name"
+msgstr "Аты"
+
+msgid "Not provided"
+msgstr "Көрсөтүлгөн эмес"
+
+msgid "Username"
+msgstr "Колдонуучу аты"
+
+msgid "Email"
+msgstr "Электрондук почта"
+
+msgid "Role"
+msgstr "Ролу"
+
+msgid "Standard currency"
+msgstr "Негизги валюта"
+
+msgid "Member since"
+msgstr "Катталгандан бери"
+
+msgid "Save standard currency"
+msgstr "Негизги валютаны сактоо"
+
+msgid "Hi, %(name)s"
+msgstr "Салам, %(name)s"
+
+msgid "Here is how %(month)s is going."
+msgstr "%(month)s айында мындай натыйжалар:"
+
+msgid "Choose month"
+msgstr "Айды тандоо"
+
+msgid "Previous month"
+msgstr "Мурунку ай"
+
+msgid "Next month"
+msgstr "Кийинки ай"
+
+msgid "Add your first account"
+msgstr "Биринчи эсебиңизди кошуңуз"
+
+msgid "Accounts are where your money lives – a wallet, a bank account or a credit card."
+msgstr "Эсептер - акчаңыз сакталган жер: капчык, банк эсеби же кредиттик карта."
+
+msgid "Add account"
+msgstr "Эсеп кошуу"
+
+msgid "Choose your standard currency"
+msgstr "Негизги валютаны тандаңыз"
+
+msgid "Dashboard totals and charts automatically convert spending from any currency (such as KGS, PKR, INR, or EUR) into one combined total."
+msgstr "Dashboard totals and charts automatically convert spending from any currency (such as KGS, PKR, INR, or EUR) into one combined total."
+
+msgid "Set standard currency"
+msgstr "Негизги валютаны коюу"
+
+msgid "%(code)s overview"
+msgstr "%(code)s көз жүгүртүү"
+
+msgid "Combined total in %(code)s (auto-converted from %(sources)s)"
+msgstr "%(code)s ичиндеги жалпы сумма (%(sources)s тарабынан автоматтык айландырылды)"
+
+msgid "Change currency"
+msgstr "Валютаны өзгөртүү"
+
+msgid "Update"
+msgstr "Жаңыртуу"
+
+msgid "Income"
+msgstr "Киреше"
+
+msgid "Expenses"
+msgstr "Чыгымдар"
+
+msgid "Net savings"
+msgstr "Таза үнөмдөө"
+
+msgid "%(rate)s%% of income saved"
+msgstr "Кирешенин %(rate)s%% бөлүгү үнөмдөлдү"
+
+msgid "Spending by category · %(code)s"
+msgstr "Категориялар боюнча чыгымдар · %(code)s"
+
+msgid "See all"
+msgstr "Баарын көрүү"
+
+msgid "Spent · %(code)s"
+msgstr "Сарпталды · %(code)s"
+
+msgid "No expenses recorded for %(month)s yet."
+msgstr "%(month)s айы үчүн чыгымдар азырынча жазылган жок."
+
+msgid "Last 6 months · %(code)s"
+msgstr "Акыркы 6 ай · %(code)s"
+
+msgid "Income %(amount)s"
+msgstr "Киреше %(amount)s"
+
+msgid "Expenses %(amount)s"
+msgstr "Чыгымдар %(amount)s"
+
+msgid "%(count)s set"
+msgstr "%(count)s set"
+
+msgid "%(count)s over limit"
+msgstr "%(count)s over limit"
+
+msgid "All on track"
+msgstr "Баары план боюнча"
+
+msgid "Manage"
+msgstr "Башкаруу"
+
+msgid "No budgets for this month."
+msgstr "Бул айга бюджет жок."
+
+msgid "Set a budget"
+msgstr "Бюджет коюу"
+
+msgid "Recent activity"
+msgstr "Акыркы аракеттер"
+
+msgid "View all"
+msgstr "Баарын көрүү"
+
+msgid "Nothing recorded in %(month)s."
+msgstr "%(month)s айында эч нерсе жазылган жок."
+
+msgid "Add transaction"
+msgstr "Операция кошуу"
+
+msgid "History"
+msgstr "Тарых"
+
+msgid "Search, filter and sort everything you have recorded."
+msgstr "Жазылган нерселердин баарын издеп, чыпкалап жана иргеңиз."
+
+msgid "Export"
+msgstr "Экспорттоо"
+
+msgid "Download %(format)s"
+msgstr "%(format)s жүктөп алуу"
+
+msgid "Add"
+msgstr "Кошуу"
+
+msgid "Filters"
+msgstr "Чыпкалар"
+
+msgctxt "button"
+msgid "Search"
+msgstr "Издөө"
+
+msgid "Clear all"
+msgstr "Баарын тазалоо"
+
+msgid "Apply filters"
+msgstr "Чыпкаларды колдонуу"
+
+msgid "Showing"
+msgstr "Көрсөтүлүүдө"
+
+msgid "%(counter)s transaction"
+msgid_plural "%(counter)s transactions"
+msgstr[0] "%(counter)s transaction"
+msgstr[1] "%(counter)s transactions"
+
+msgid "Income · %(code)s"
+msgstr "Income · %(code)s"
+
+msgid "Expenses · %(code)s"
+msgstr "Expenses · %(code)s"
+
+msgid "Net · %(code)s"
+msgstr "Net · %(code)s"
+
+msgid "incl. %(sources)s"
+msgstr "incl. %(sources)s"
+
+msgid "Date"
+msgstr "Күн"
+
+msgid "Description"
+msgstr "Түшүндүрмө"
+
+msgid "Account"
+msgstr "Эсеп"
+
+msgid "Amount"
+msgstr "Сумма"
+
+msgid "Actions"
+msgstr "Аракеттер"
+
+msgid "Edit %(name)s"
+msgstr "%(name)s өзгөртүү"
+
+msgid "Pages"
+msgstr "Барактар"
+
+msgid "Previous"
+msgstr "Мурунку"
+
+msgid "Page %(number)s of %(total)s"
+msgstr "%(number)s-барак, бардыгы %(total)s"
+
+msgid "Next"
+msgstr "Кийинки"
+
+msgid "No transactions match your search"
+msgstr "Издөөгө дал келген операциялар жок"
+
+msgid "Try a different word, widen the date range or remove some filters."
+msgstr "Башка сөздү колдонуп, күн диапазонун кеңейтип же кээ бир чыпкаларды алып салыңыз."
+
+msgid "Clear search and filters"
+msgstr "Издөөнү жана чыпкаларды тазалоо"
+
+msgid "No transactions yet"
+msgstr "Операциялар азырынча жок"
+
+msgid "Record your first income or expense to start seeing insights."
+msgstr "Киреше же чыгымды биринчи жолу жазып, статистиканы көрүңүз."
+
+msgid "Add a transaction"
+msgstr "Операция кошуу"
+
+msgid "Edit transaction"
+msgstr "Операцияны өзгөртүү"
+
+msgid "Back"
+msgstr "Артка"
+
+msgid "Balances and budgets update automatically when you save."
+msgstr "Сактаганда эсептер жана бюджеттер автоматтык түрдө жаңыланат."
+
+msgid "Transaction type"
+msgstr "Операция тиби"
+
+msgid "Budget exception"
+msgstr "Бюджеттен ашуу"
+
+msgid "Save changes"
+msgstr "Өзгөртүүлөрдү сактоо"
+
+msgid "Save transaction"
+msgstr "Операцияны сактоо"
+
+msgid "Save and view list"
+msgstr "Сактоо жана тизмени көрүү"
+
+msgid "Cancel"
+msgstr "Жокко чыгаруу"
+
+msgid "How the rules work"
+msgstr "Эрежелер кантип иштейт"
+
+msgid "<strong>Any currency</strong> can be entered and converts automatically into the selected account's currency."
+msgstr "<strong>Any currency</strong> can be entered and converts automatically into the selected account's currency."
+
+msgid "<strong>Cash</strong> can't go below zero."
+msgstr "<strong>Cash</strong> can't go below zero."
+
+msgid "<strong>Bank accounts</strong> may use their overdraft."
+msgstr "<strong>Bank accounts</strong> may use their overdraft."
+
+msgid "<strong>Credit cards</strong> can spend up to their credit limit."
+msgstr "<strong>Credit cards</strong> can spend up to their credit limit."
+
+msgid "<strong>Strict budgets</strong> need a reason above the monthly limit. Enter it under Budget exception."
+msgstr "<strong>Strict budgets</strong> need a reason above the monthly limit. Enter it under Budget exception."
+
+msgid "Need a new category?"
+msgstr "Жаңы категория керекпи?"
+
+msgid "All transactions"
+msgstr "Бардык операциялар"
+
+msgid "Originally %(amount)s"
+msgstr "Баштапкы суммасы %(amount)s"
+
+msgid "Edit"
+msgstr "Өзгөртүү"
+
+msgid "Delete"
+msgstr "Өчүрүү"
+
+msgid "Details"
+msgstr "Кошумча маалымат"
+
+msgid "Conversion"
+msgstr "Айландыруу"
+
+msgid "Tags"
+msgstr "Тегдер"
+
+msgid "None"
+msgstr "Жок"
+
+msgid "Note"
+msgstr "Эскертүү"
+
+msgid "Reason for going over budget"
+msgstr "Бюджеттен ашуу себеби"
+
+msgid "Recorded"
+msgstr "Жазылган"
+
+msgid "edited %(ago)s ago"
+msgstr "%(ago)s мурун өзгөртүлдү"
+
+msgid "Each account type follows its own spending rule."
+msgstr "Each account type follows its own spending rule."
+
+msgid "New account"
+msgstr "Жаңы эсеп"
+
+msgid "Net worth · %(code)s"
+msgstr "Таза каражат · %(code)s"
+
+msgid "Available · %(code)s"
+msgstr "Жеткиликтүү · %(code)s"
+
+msgid "%(percent)s%% of the credit limit used"
+msgstr "%(percent)s%% of the credit limit used"
+
+msgid "No accounts yet"
+msgstr "No accounts yet"
+
+msgid "Add a wallet, bank account or credit card."
+msgstr "Add a wallet, bank account or credit card."
+
+msgid "All accounts"
+msgstr "All accounts"
+
+msgid "Balance · %(code)s"
+msgstr "Balance · %(code)s"
+
+msgid "Available to spend"
+msgstr "Сарптага жетет"
+
+msgid "%(percent)s%% of limit used"
+msgstr "%(percent)s%% of limit used"
+
+msgid "Latest transactions"
+msgstr "Акыркы операциялар"
+
+msgid "See all %(count)s"
+msgstr "See all %(count)s"
+
+msgid "No transactions in this account yet."
+msgstr "No transactions in this account yet."
+
+msgid "Planning"
+msgstr "Пландаштыруу"
+
+msgid "Monthly spending limits per category."
+msgstr "Категория боюнча айлык чыгым чектери."
+
+msgid "New budget"
+msgstr "Жаңы бюджет"
+
+msgid "Total for %(month)s · %(code)s"
+msgstr "Total for %(month)s · %(code)s"
+
+msgid "of %(amount)s"
+msgstr "of %(amount)s"
+
+msgid "%(percent)s%% used"
+msgstr "%(percent)s%% used"
+
+msgid "Over budget"
+msgstr "Бюджеттен ашты"
+
+msgid "Almost there"
+msgstr "Бара-бара бүттү"
+
+msgid "On track"
+msgstr "Жоспордо"
+
+msgid "%(amount)s left"
+msgstr "%(amount)s left"
+
+msgid "%(amount)s over"
+msgstr "%(amount)s over"
+
+msgid "Unspent money carried over from last month"
+msgstr "Unspent money carried over from last month"
+
+msgid "+%(amount)s rolled over"
+msgstr "+%(amount)s rolled over"
+
+msgid "See transactions"
+msgstr "Операцияларды көрүү"
+
+msgid "Edit budget"
+msgstr "Бюджетти өзгөртүү"
+
+msgid "Delete budget"
+msgstr "Бюджетти өчүрүү"
+
+msgid "No budgets for this month"
+msgstr "Бул айга бюджет жок"
+
+msgid "Set a spending limit for a category and choose how strict it should be."
+msgstr "Set a spending limit for a category and choose how strict it should be."
+
+msgid "Create a budget"
+msgstr "Бюджет түзүү"
+
+msgid "Budget types"
+msgstr "Бюджет түрлөрү"
+
+msgid "Strict"
+msgstr "Катуу"
+
+msgid "Flexible"
+msgstr "Ийкемдүү"
+
+msgid "Rollover"
+msgstr "Көчүрүлүү"
+
+msgid "Add a reason when you record an expense above the monthly limit."
+msgstr "Add a reason when you record an expense above the monthly limit."
+
+msgid "Lets you go over the limit, but warns you when you do."
+msgstr "Lets you go over the limit, but warns you when you do."
+
+msgid "Flexible, plus last month's unspent money is added to this month."
+msgstr "Flexible, plus last month's unspent money is added to this month."
+
+msgid "Set a monthly limit for one expense category."
+msgstr "Set a monthly limit for one expense category."
+
+msgid "Budget policy"
+msgstr "Budget policy"
+
+msgid "Save an over-limit expense with a written reason."
+msgstr "Save an over-limit expense with a written reason."
+
+msgid "Show a warning when spending exceeds the limit."
+msgstr "Show a warning when spending exceeds the limit."
+
+msgid "Adds last month's unspent money to this month."
+msgstr "Adds last month's unspent money to this month."
+
+msgid "Save budget"
+msgstr "Бюджетти сактоо"
+
+msgid "Default categories are shared by everyone. Add your own for anything else."
+msgstr "Default categories are shared by everyone. Add your own for anything else."
+
+msgid "New category"
+msgstr "Жаңы категория"
+
+msgid "Expense categories"
+msgstr "Чыгым категориялары"
+
+msgid "Income categories"
+msgstr "Киреше категориялары"
+
+msgid "Default"
+msgstr "Негизги"
+
+msgid "Yours"
+msgstr "Сиздики"
+
+msgid "Managed by administrators"
+msgstr "Managed by administrators"
+
+msgid "Shared"
+msgstr "Жалпы"
+
+msgid "Delete %(name)s"
+msgstr "Delete %(name)s"
+
+msgid "Administrators only"
+msgstr "Administrators only"
+
+msgid "Manage the shared default categories and see how the app is used."
+msgstr "Manage the shared default categories and see how the app is used."
+
+msgid "Open Django admin"
+msgstr "Open Django admin"
+
+msgid "Users"
+msgstr "Users"
+
+msgid "Default categories"
+msgstr "Default categories"
+
+msgid "used %(counter)s time"
+msgid_plural "used %(counter)s times"
+msgstr[0] "used %(counter)s time"
+msgstr[1] "used %(counter)s times"
+
+msgid "User"
+msgstr "User"
+
+msgid "Joined"
+msgstr "Joined"
+
+msgid "Admin"
+msgstr "Admin"
+
+msgid "no email"
+msgstr "no email"
+
+msgid "Save"
+msgstr "Сактоо"
+
+msgid "Delete %(kind)s"
+msgstr "%(kind)s өчүрүү"
+
+msgid "Delete this %(kind)s?"
+msgstr "Бул %(kind)s өчүрүлсүнбү?"
+
+msgid "This cannot be undone."
+msgstr "Муну артка кайтаруу мүмкүн эмес."
+
+msgid "You don't have access to this page"
+msgstr "You don't have access to this page"
+
+msgid "This area is for administrators only, or the record belongs to someone else."
+msgstr "This area is for administrators only, or the record belongs to someone else."
+
+msgid "Page not found"
+msgstr "Барак табылган жок"
+
+msgid "The page or record you are looking for doesn't exist, or it belongs to another user."
+msgstr "The page or record you are looking for doesn't exist, or it belongs to another user."
+
+msgid "Something went wrong"
+msgstr "Бир жерден ката кетти"
+
+msgid "An unexpected error happened. Please try again in a moment."
+msgstr "An unexpected error happened. Please try again in a moment."
+
+msgid "Go to the dashboard"
+msgstr "Башкы бетке өтүү"
+
+msgid "The date cannot be in the future."
+msgstr "The date cannot be in the future."
+
+msgid "This record is still in use and cannot be deleted."
+msgstr "This record is still in use and cannot be deleted."
+
+msgid "Cash"
+msgstr "Накталай"
+
+msgid "Bank account"
+msgstr "Банк эсеби"
+
+msgid "Credit card"
+msgstr "Кредиттик карта"
+
+msgid "Bank"
+msgstr "Банк"
+
+msgid "Overdraft / credit limit"
+msgstr "Овердрафт / кредиттик лимит"
+
+msgid "How far below zero this account may go. Cash accounts must use 0."
+msgstr "How far below zero this account may go. Cash accounts must use 0."
+
+msgid "This account still has transactions. Delete or move them before deleting the account."
+msgstr "This account still has transactions. Delete or move them before deleting the account."
+
+msgid "No overdraft allowed"
+msgstr "No overdraft allowed"
+
+msgid "Overdraft up to %(amount)s"
+msgstr "Overdraft up to %(amount)s"
+
+msgid "Credit limit %(amount)s"
+msgstr "Credit limit %(amount)s"
+
+msgid "%(account)s only has %(available)s available, so %(amount)s cannot be taken from it."
+msgstr "%(account)s only has %(available)s available, so %(amount)s cannot be taken from it."
+
+msgid "Not enough cash in %(account)s: you have %(balance)s."
+msgstr "Not enough cash in %(account)s: you have %(balance)s."
+
+msgid "%(account)s would go past its overdraft: only %(available)s is available (balance plus overdraft)."
+msgstr "%(account)s would go past its overdraft: only %(available)s is available (balance plus overdraft)."
+
+msgid "This would exceed the credit limit of %(account)s: only %(available)s of credit is left."
+msgstr "This would exceed the credit limit of %(account)s: only %(available)s of credit is left."
+
+msgid "Cash accounts cannot have an overdraft or credit limit."
+msgstr "Cash accounts cannot have an overdraft or credit limit."
+
+msgid "The limit must cover the current balance of %(balance)s."
+msgstr "The limit must cover the current balance of %(balance)s."
+
+msgctxt "transaction kind"
+msgid "Expense"
+msgstr "Чыгым"
+
+msgctxt "transaction kind"
+msgid "Income"
+msgstr "Киреше"
+
+msgid "Leave empty for a default category shared by all users."
+msgstr "Leave empty for a default category shared by all users."
+
+msgid "Choose an icon shown next to the category name."
+msgstr "Choose an icon shown next to the category name."
+
+msgid "Use a hex colour such as #6366F1."
+msgstr "Use a hex colour such as #6366F1."
+
+msgid "This category is used by existing transactions, so it cannot be deleted. Move those transactions to another category first."
+msgstr "This category is used by existing transactions, so it cannot be deleted. Move those transactions to another category first."
+
+msgid "categories"
+msgstr "categories"
+
+msgid "Pick an income category."
+msgstr "Pick an income category."
+
+msgid "Pick an expense category."
+msgstr "Pick an expense category."
+
+msgid "Stored as the first day of the month."
+msgstr "Stored as the first day of the month."
+
+msgid "Budgets can only be set for expense categories."
+msgstr "Budgets can only be set for expense categories."
+
+msgid "Dashboard totals and charts are combined and shown in this currency."
+msgstr "Dashboard totals and charts are combined and shown in this currency."
+
+msgid "Opening balance"
+msgstr "Opening balance"
+
+msgid "In the selected currency. Use a negative number for credit card debt."
+msgstr "In the selected currency. Use a negative number for credit card debt."
+
+msgid "e.g. Main bank account"
+msgstr "e.g. Main bank account"
+
+msgctxt "object name"
+msgid "Name"
+msgstr "Аты"
+
+msgid "Kind"
+msgstr "Kind"
+
+msgid "Currency"
+msgstr "Currency"
+
+msgid "In the selected currency. Cash accounts must use 0."
+msgstr "In the selected currency. Cash accounts must use 0."
+
+msgid "You already have an account with this name."
+msgstr "You already have an account with this name."
+
+msgid "The balance cannot be lower than the overdraft / credit limit allows."
+msgstr "The balance cannot be lower than the overdraft / credit limit allows."
+
+msgid "The currency cannot change after transactions have been recorded."
+msgstr "The currency cannot change after transactions have been recorded."
+
+msgid "Icon"
+msgstr "Icon"
+
+msgid "Color"
+msgstr "Color"
+
+msgid "A category with this name and type already exists."
+msgstr "A category with this name and type already exists."
+
+msgid "The type cannot change while transactions use this category."
+msgstr "The type cannot change while transactions use this category."
+
+msgid "Pick any currency. If it differs from the account currency, it converts automatically."
+msgstr "Pick any currency. If it differs from the account currency, it converts automatically."
+
+msgid "Optional, separated by commas – e.g. travel, work"
+msgstr "Optional, separated by commas – e.g. travel, work"
+
+msgid "travel, work"
+msgstr "travel, work"
+
+msgid "e.g. Weekly groceries"
+msgstr "e.g. Weekly groceries"
+
+msgid "Anything worth remembering…"
+msgstr "Anything worth remembering…"
+
+msgid "Converted automatically when the transaction currency differs from the account."
+msgstr "Converted automatically when the transaction currency differs from the account."
+
+msgid "Choose an account"
+msgstr "Choose an account"
+
+msgid "Choose a category"
+msgstr "Choose a category"
+
+msgid "Each tag can be at most 30 characters long."
+msgstr "Each tag can be at most 30 characters long."
+
+msgid "Use at most 8 tags."
+msgstr "Use at most 8 tags."
+
+msgid "Pick an income category for this transaction."
+msgstr "Pick an income category for this transaction."
+
+msgid "Pick an expense category for this transaction."
+msgstr "Pick an expense category for this transaction."
+
+msgid "Converted amount in %(currency)s is too small (rounds to %(zero)s). Enter a larger amount."
+msgstr "Converted amount in %(currency)s is too small (rounds to %(zero)s). Enter a larger amount."
+
+msgid "Month"
+msgstr "Month"
+
+msgid "Monthly limit"
+msgstr "Monthly limit"
+
+msgid "Choose an expense category"
+msgstr "Choose an expense category"
+
+msgid "Only expenses in this currency count toward the limit."
+msgstr "Only expenses in this currency count toward the limit."
+
+msgid "You already have a %(category)s budget in %(currency)s for %(month)s."
+msgstr "You already have a %(category)s budget in %(currency)s for %(month)s."
+
+msgid "Newest first"
+msgstr "Newest first"
+
+msgid "Oldest first"
+msgstr "Oldest first"
+
+msgid "Largest amount"
+msgstr "Largest amount"
+
+msgid "Smallest amount"
+msgstr "Smallest amount"
+
+msgid "Description A–Z"
+msgstr "Description A–Z"
+
+msgid "Search description, note or tag…"
+msgstr "Search description, note or tag…"
+
+msgid "All types"
+msgstr "All types"
+
+msgid "All currencies"
+msgstr "All currencies"
+
+msgid "All categories"
+msgstr "All categories"
+
+msgid "From"
+msgstr "From"
+
+msgid "To"
+msgstr "To"
+
+msgid "Min amount"
+msgstr "Min amount"
+
+msgid "Max amount"
+msgstr "Max amount"
+
+msgid "Sort"
+msgstr "Sort"
+
+msgid "Compared in each transaction's account currency; filter by currency for a single unit."
+msgstr "Compared in each transaction's account currency; filter by currency for a single unit."
+
+msgid "The end date must be after the start date."
+msgstr "The end date must be after the start date."
+
+msgid "The maximum must be larger than the minimum."
+msgstr "The maximum must be larger than the minimum."
+
+msgid "Your name"
+msgstr "Your name"
+
+msgid "Used only to identify your account."
+msgstr "Used only to identify your account."
+
+msgid "Your dashboard totals and starter wallet will use this currency. You can change it later."
+msgstr "Your dashboard totals and starter wallet will use this currency. You can change it later."
+
+msgid "An account with this email already exists."
+msgstr "An account with this email already exists."
+
+msgid "Search"
+msgstr "Издөө"
+
+msgid "%(currency)s amounts must be whole units."
+msgstr "%(currency)s amounts must be whole units."
+
+msgid "%(currency)s amounts can have at most %(places)s decimal place."
+msgid_plural "%(currency)s amounts can have at most %(places)s decimal places."
+msgstr[0] "%(currency)s amounts can have at most %(places)s decimal place."
+msgstr[1] "%(currency)s amounts can have at most %(places)s decimal places."
+
+msgid "Automatic conversion is not available for currency %(code)s."
+msgstr "Automatic conversion is not available for currency %(code)s."
+
+msgid "Automatic conversion is not available for this currency."
+msgstr "Automatic conversion is not available for this currency."
+
+msgid "You can only delete your own transactions."
+msgstr "You can only delete your own transactions."
+
+msgid "Deleting this income would leave %(account)s without enough money for the expenses already paid from it. (%(reason)s)"
+msgstr "Deleting this income would leave %(account)s without enough money for the expenses already paid from it. (%(reason)s)"
+
+msgid "Amount must be greater than zero."
+msgstr "Amount must be greater than zero."
+
+msgid "You can only use your own accounts."
+msgstr "You can only use your own accounts."
+
+msgid "You can only use your own or default categories."
+msgstr "You can only use your own or default categories."
+
+msgid "“%(category)s” is an income category; pick an expense category instead."
+msgstr "“%(category)s” is an income category; pick an expense category instead."
+
+msgid "“%(category)s” is an expense category; pick an income category instead."
+msgstr "“%(category)s” is an expense category; pick an income category instead."
+
+msgid "Heads up: you have now used %(percent)s%% of your %(category)s budget for this month."
+msgstr "Heads up: you have now used %(percent)s%% of your %(category)s budget for this month."
+
+msgid "A reason is required for expenses above the limit."
+msgstr "A reason is required for expenses above the limit."
+
+msgid "This expense puts %(category)s %(excess)s over budget. Add a reason to save it."
+msgstr "This expense puts %(category)s %(excess)s over budget. Add a reason to save it."
+
+msgid "%(category)s is %(excess)s over budget. Your reason was saved."
+msgstr "%(category)s is %(excess)s over budget. Your reason was saved."
+
+msgid "Allows going over the limit, but warns you."
+msgstr "Allows going over the limit, but warns you."
+
+msgid "You are now %(excess)s over your %(category)s budget for this month."
+msgstr "You are now %(excess)s over your %(category)s budget for this month."
+
+msgid "Unspent money from last month is added to this month's limit."
+msgstr "Unspent money from last month is added to this month's limit."
+
+msgid "Deleted."
+msgstr "Deleted."
+
+msgid "Standard dashboard currency set to %(code)s."
+msgstr "Standard dashboard currency set to %(code)s."
+
+msgid "Choose a valid currency from the list."
+msgstr "Choose a valid currency from the list."
+
+msgid "Choose valid ISO currency codes."
+msgstr "Choose valid ISO currency codes."
+
+msgid "Invalid amount."
+msgstr "Invalid amount."
+
+msgid "Amount must be positive."
+msgstr "Amount must be positive."
+
+msgid "Add an account first – transactions need an account to come from."
+msgstr "Add an account first – transactions need an account to come from."
+
+msgid "%(kind)s of %(amount)s (converted from %(original)s) recorded."
+msgstr "%(kind)s of %(amount)s (converted from %(original)s) recorded."
+
+msgid "%(kind)s of %(amount)s recorded."
+msgstr "%(kind)s of %(amount)s recorded."
+
+msgid "Transaction updated."
+msgstr "Transaction updated."
+
+msgid "Transaction deleted and the account balance was corrected."
+msgstr "Transaction deleted and the account balance was corrected."
+
+msgctxt "object to delete"
+msgid "transaction"
+msgstr "transaction"
+
+msgctxt "object to delete"
+msgid "account"
+msgstr "account"
+
+msgctxt "object to delete"
+msgid "category"
+msgstr "category"
+
+msgctxt "object to delete"
+msgid "default category"
+msgstr "default category"
+
+msgctxt "object to delete"
+msgid "budget"
+msgstr "budget"
+
+msgid "The account balance will be corrected automatically."
+msgstr "The account balance will be corrected automatically."
+
+msgid "Wallets, bank accounts and credit cards."
+msgstr "Wallets, bank accounts and credit cards."
+
+msgid "Account “%(name)s” created."
+msgstr "Account “%(name)s” created."
+
+msgid "Edit account"
+msgstr "Edit account"
+
+msgid "The balance itself changes only through transactions."
+msgstr "The balance itself changes only through transactions."
+
+msgid "Account updated."
+msgstr "Account updated."
+
+msgid "Account deleted."
+msgstr "Account deleted."
+
+msgid "Accounts that still have transactions cannot be deleted."
+msgstr "Accounts that still have transactions cannot be deleted."
+
+msgid "Category “%(name)s” saved."
+msgstr "Category “%(name)s” saved."
+
+msgid "Your own category, visible only to you."
+msgstr "Your own category, visible only to you."
+
+msgid "Edit category"
+msgstr "Edit category"
+
+msgid "Category deleted."
+msgstr "Category deleted."
+
+msgid "Categories used by transactions cannot be deleted. Budgets for it are removed."
+msgstr "Categories used by transactions cannot be deleted. Budgets for it are removed."
+
+msgid "New default category"
+msgstr "New default category"
+
+msgid "Shared with every user."
+msgstr "Shared with every user."
+
+msgid "Edit default category"
+msgstr "Edit default category"
+
+msgid "Changes apply to every user."
+msgstr "Changes apply to every user."
+
+msgid "Default category deleted."
+msgstr "Default category deleted."
+
+msgid "It disappears for every user. Categories in use cannot be deleted."
+msgstr "It disappears for every user. Categories in use cannot be deleted."
+
+msgid "Budget for %(category)s saved."
+msgstr "Budget for %(category)s saved."
+
+msgid "Budget deleted. Your transactions were not changed."
+msgstr "Budget deleted. Your transactions were not changed."
+
+msgid "Only the spending limit is removed; transactions stay."
+msgstr "Only the spending limit is removed; transactions stay."
+
+msgid "Welcome, %(name)s! We created a “Wallet” cash account in %(currency)s to get you started."
+msgstr "Welcome, %(name)s! We created a “Wallet” cash account in %(currency)s to get you started."
+
+msgid "Welcome back, %(name)s!"
+msgstr "Welcome back, %(name)s!"
+
+msgid "Rent & Housing"
+msgstr "Rent & Housing"
+
+msgid "Transport"
+msgstr "Transport"
+
+msgid "Eating Out"
+msgstr "Eating Out"
+
+msgid "Utilities"
+msgstr "Utilities"
+
+msgid "Health"
+msgstr "Health"
+
+msgid "Entertainment"
+msgstr "Entertainment"
+
+msgid "Shopping"
+msgstr "Shopping"
+
+msgid "Education"
+msgstr "Education"
+
+msgid "Other"
+msgstr "Other"
+
+msgid "Salary"
+msgstr "Salary"
+
+msgid "Freelance"
+msgstr "Freelance"
+
+msgid "Gifts"
+msgstr "Gifts"
+
+msgid "Other Income"
+msgstr "Other Income"
+
+msgid "Dining"
+msgstr "Dining"
+
+msgid "Coffee"
+msgstr "Coffee"
+
+msgid "Housing"
+msgstr "Housing"
+
+msgid "Car"
+msgstr "Car"
+
+msgid "Train"
+msgstr "Train"
+
+msgid "Travel"
+msgstr "Travel"
+
+msgid "Vacation"
+msgstr "Vacation"
+
+msgid "Clothing"
+msgstr "Clothing"
+
+msgid "Pharmacy"
+msgstr "Pharmacy"
+
+msgid "Fitness"
+msgstr "Fitness"
+
+msgid "Sports"
+msgstr "Sports"
+
+msgid "Pets"
+msgstr "Pets"
+
+msgid "Tuition"
+msgstr "Tuition"
+
+msgid "Audio & Music"
+msgstr "Audio & Music"
+
+msgid "Games"
+msgstr "Games"
+
+msgid "Phone"
+msgstr "Phone"
+
+msgid "Freelance & Tech"
+msgstr "Freelance & Tech"
+
+msgid "Salary & Work"
+msgstr "Salary & Work"
+
+msgid "Income & Savings"
+msgstr "Income & Savings"
+
+msgid "Cards"
+msgstr "Cards"
+
+msgid "Banking"
+msgstr "Banking"
+
+msgid "Investments"
+msgstr "Investments"
+
+msgid "Bills"
+msgstr "Bills"
+
+msgid "Garden & Eco"
+msgstr "Garden & Eco"
+
+msgid "Global"
+msgstr "Global"
+
+msgid "Luxury"
+msgstr "Luxury"
+
+msgid "Repairs"
+msgstr "Repairs"
+
+msgid "Insurance"
+msgstr "Insurance"
+
+msgid "Celebration"
+msgstr "Celebration"
+
+msgid "General"
+msgstr "General"
+
+msgid "Type a currency code or name"
+msgstr "Type a currency code or name"
+
+msgid "No matching currencies"
+msgstr "No matching currencies"
+
+msgid "Choose a currency from the matching options."
+msgstr "Choose a currency from the matching options."
+
+msgid "Auto-converts to %(amount)s (1 %(from)s = %(rate)s %(to)s)"
+msgstr "Auto-converts to %(amount)s (1 %(from)s = %(rate)s %(to)s)"
+
+msgid "Auto-converts to %(amount)s on %(account)s (1 %(from)s = %(rate)s %(to)s)"
+msgstr "Auto-converts to %(amount)s on %(account)s (1 %(from)s = %(rate)s %(to)s)"
+
+msgid "Will auto-convert from %(from)s to %(to)s (1 %(from)s = %(rate)s %(to)s)"
+msgstr "Will auto-convert from %(from)s to %(to)s (1 %(from)s = %(rate)s %(to)s)"
+
+msgid "Will auto-convert from %(from)s to %(to)s on %(account)s (1 %(from)s = %(rate)s %(to)s)"
+msgstr "Will auto-convert from %(from)s to %(to)s on %(account)s (1 %(from)s = %(rate)s %(to)s)"
+
+msgid "M j"
+msgstr "M j"
+
+msgid "M j, Y"
+msgstr "M j, Y"
+
+msgid "M j, Y H:i"
+msgstr "M j, Y H:i"
+
+msgid "l, F j, Y"
+msgstr "l, F j, Y"
+
+msgid "F j, Y"
+msgstr "F j, Y"
+
+# --- Post-merge dashboard and settings --------------------------------------
+msgid "%(month)s expenses %(amount)s"
+msgstr "%(month)s айындагы чыгымдар %(amount)s"
+
+msgid "%(month)s income %(amount)s"
+msgstr "%(month)s айындагы кирешелер %(amount)s"
+
+msgid "Add to favorites"
+msgstr "Тандалмаларга кошуу"
+
+msgid "Choose the display language for the interface."
+msgstr "Интерфейс үчүн көрсөтүү тилин тандаңыз."
+
+msgid "Choose your standard currency when creating your account. You can change it later in Settings."
+msgstr "Аккаунт түзгөндө негизги валютаны тандаңыз. Аны кийинчерээк Жөндөөлөрдөн өзгөртсөңүз болот."
+
+msgid "Clear search"
+msgstr "Издөөнү тазалоо"
+
+msgid "Click to view transactions"
+msgstr "Операцияларды көрүү үчүн басыңыз"
+
+msgid "Confirmed!"
+msgstr "Ырасталды!"
+
+msgid "Current standard currency: %(code)s"
+msgstr "Учурдагы негизги валюта: %(code)s"
+
+msgid "Customize appearance, language, and your standard currency."
+msgstr "Көрүнүштү, тилди жана негизги валютаны тууралаңыз."
+
+msgid "Dark mode"
+msgstr "Караңгы режим"
+
+msgid "Exported"
+msgstr "Экспорттолду"
+
+msgid "Exporting..."
+msgstr "Экспорттолууда..."
+
+msgid "Hold a little longer"
+msgstr "Бир аз көбүрөөк басып туруңуз"
+
+msgid "Hold the delete button to confirm"
+msgstr "Ырастоо үчүн өчүрүү баскычын басып туруңуз"
+
+msgid "Hold to confirm"
+msgstr "Ырастоо үчүн басып туруңуз"
+
+msgid "Home"
+msgstr "Башкы бет"
+
+msgid "Home totals and charts are combined and shown in this currency."
+msgstr "Башкы беттин жалпы суммасы жана графиктери бул валютада бириктирилип көрсөтүлөт."
+
+msgid "Keep holding..."
+msgstr "Дагы басып туруңуз..."
+
+msgid "Log in to see your home overview."
+msgstr "Башкы беттин көз жүгүртүүүн көрүү үчүн кириңиз."
+
+msgid "Log out of your account on this device."
+msgstr "Бул түзмөктөгү аккаунтуңуздан чыгыңыз."
+
+msgid "Preferences"
+msgstr "Тандоо параметрлери"
+
+msgid "Remove from favorites"
+msgstr "Тандалмалардан алып салуу"
+
+msgid "Search transactions"
+msgstr "Операцияларды издөө"
+
+msgid "Search transactions..."
+msgstr "Операцияларды издөө..."
+
+msgid "Settings"
+msgstr "Жөндөөлөр"
+
+msgid "Sign out"
+msgstr "Чыгуу"
+
+msgid "Standard currency set to %(code)s."
+msgstr "Негизги валюта %(code)s кылып коюлду."
+
+msgid "Switch between light and dark appearance."
+msgstr "Жарык жана караңгы көрүнүштөрдүн ортосунда которулуңуз."
+
+msgid "Working..."
+msgstr "Аткарылууда..."

@@ -1,4 +1,4 @@
-"""The interface can be switched between English and Russian."""
+"""The interface can be switched between English, Russian and Kyrgyz."""
 
 from django.conf import settings
 from django.test import TestCase
@@ -24,6 +24,7 @@ class LanguageSwitchTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         response = self.client.get(reverse("home"))
         self.assertContains(response, '<html lang="en">')
         self.assertContains(response, 'value="ru"')
+        self.assertContains(response, 'value="ky"')
 
     def test_switching_to_russian_is_remembered(self):
         response = self.switch_to("ru", next_url=reverse("login"))
@@ -38,6 +39,15 @@ class LanguageSwitchTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         response = self.client.get(reverse("home"), HTTP_ACCEPT_LANGUAGE="ru-RU,ru;q=0.9")
         self.assertContains(response, '<html lang="ru">')
 
+    def test_switching_to_kyrgyz_is_remembered(self):
+        response = self.switch_to("ky", next_url=reverse("login"))
+        self.assertRedirects(response, reverse("login"), fetch_redirect_response=False)
+        self.assertEqual(self.client.cookies[settings.LANGUAGE_COOKIE_NAME].value, "ky")
+        page = self.client.get(reverse("login"))
+        self.assertContains(page, '<html lang="ky">')
+        self.assertContains(page, 'aria-label="Тил"')
+
+
     def test_switch_is_shown_in_settings(self):
         self.client.force_login(self.user)
         response = self.client.get(reverse("settings"))
@@ -49,11 +59,31 @@ class LanguageSwitchTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         response = self.client.get(reverse("home"))
         self.assertContains(response, 'title="English"')
         self.assertContains(response, 'title="Русский"')
+        self.assertContains(response, 'title="Кыргызча"')
 
     def test_unknown_language_is_ignored(self):
         self.switch_to("xx")
         response = self.client.get(reverse("home"))
         self.assertContains(response, '<html lang="en">')
+
+
+class KyrgyzPublicPageTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
+    def setUp(self):
+        super().setUp()
+        self.client.cookies[settings.LANGUAGE_COOKIE_NAME] = "ky"
+
+    def test_landing_page(self):
+        response = self.client.get(reverse("home"))
+        self.assertContains(response, '<html lang="ky">')
+        self.assertContains(response, "Жеке чыгымдар китеби")
+        self.assertContains(response, "Айлык бюджеттер")
+
+    def test_settings_page(self):
+        self.client.force_login(self.user)
+        response = self.client.get(reverse("settings"))
+        self.assertContains(response, "Жөндөөлөр")
+        self.assertContains(response, "Тандоо параметрлери")
+        self.assertContains(response, "Караңгы режим")
 
 
 class RussianPublicPageTests(ResetLanguageMixin, TestCase):
