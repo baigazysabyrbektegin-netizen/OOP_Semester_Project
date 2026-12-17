@@ -1157,133 +1157,133 @@ msgid "Welcome back, %(name)s!"
 msgstr "Кайра кош келиңиз, %(name)s!"
 
 msgid "Rent & Housing"
-msgstr "Rent & Housing"
+msgstr "Ижара жана турак жай"
 
 msgid "Transport"
-msgstr "Transport"
+msgstr "Транспорт"
 
 msgid "Eating Out"
-msgstr "Eating Out"
+msgstr "Кафе жана ресторандар"
 
 msgid "Utilities"
-msgstr "Utilities"
+msgstr "Коммуналдык кызматтар"
 
 msgid "Health"
-msgstr "Health"
+msgstr "Ден соолук"
 
 msgid "Entertainment"
-msgstr "Entertainment"
+msgstr "Көңүл ачуу"
 
 msgid "Shopping"
-msgstr "Shopping"
+msgstr "Сатып алуулар"
 
 msgid "Education"
-msgstr "Education"
+msgstr "Билим берүү"
 
 msgid "Other"
-msgstr "Other"
+msgstr "Башка"
 
 msgid "Salary"
-msgstr "Salary"
+msgstr "Айлык акы"
 
 msgid "Freelance"
-msgstr "Freelance"
+msgstr "Фриланс"
 
 msgid "Gifts"
-msgstr "Gifts"
+msgstr "Белектер"
 
 msgid "Other Income"
-msgstr "Other Income"
+msgstr "Башка кирешелер"
 
 msgid "Dining"
-msgstr "Dining"
+msgstr "Сыртта тамактануу"
 
 msgid "Coffee"
-msgstr "Coffee"
+msgstr "Кофе"
 
 msgid "Housing"
-msgstr "Housing"
+msgstr "Турак жай"
 
 msgid "Car"
-msgstr "Car"
+msgstr "Унаа"
 
 msgid "Train"
-msgstr "Train"
+msgstr "Поезд"
 
 msgid "Travel"
-msgstr "Travel"
+msgstr "Саякат"
 
 msgid "Vacation"
-msgstr "Vacation"
+msgstr "Эс алуу"
 
 msgid "Clothing"
-msgstr "Clothing"
+msgstr "Кийим-кече"
 
 msgid "Pharmacy"
-msgstr "Pharmacy"
+msgstr "Дарыкана"
 
 msgid "Fitness"
-msgstr "Fitness"
+msgstr "Фитнес"
 
 msgid "Sports"
-msgstr "Sports"
+msgstr "Спорт"
 
 msgid "Pets"
-msgstr "Pets"
+msgstr "Үй жаныбарлары"
 
 msgid "Tuition"
-msgstr "Tuition"
+msgstr "Окуу акысы"
 
 msgid "Audio & Music"
-msgstr "Audio & Music"
+msgstr "Аудио жана музыка"
 
 msgid "Games"
-msgstr "Games"
+msgstr "Оюндар"
 
 msgid "Phone"
-msgstr "Phone"
+msgstr "Телефон"
 
 msgid "Freelance & Tech"
-msgstr "Freelance & Tech"
+msgstr "Фриланс жана техника"
 
 msgid "Salary & Work"
-msgstr "Salary & Work"
+msgstr "Айлык жана жумуш"
 
 msgid "Income & Savings"
-msgstr "Income & Savings"
+msgstr "Киреше жана топтоо"
 
 msgid "Cards"
-msgstr "Cards"
+msgstr "Карталар"
 
 msgid "Banking"
-msgstr "Banking"
+msgstr "Банк кызматтары"
 
 msgid "Investments"
-msgstr "Investments"
+msgstr "Инвестициялар"
 
 msgid "Bills"
-msgstr "Bills"
+msgstr "Төлөнүүчү эсептер"
 
 msgid "Garden & Eco"
-msgstr "Garden & Eco"
+msgstr "Бакча жана экология"
 
 msgid "Global"
-msgstr "Global"
+msgstr "Дүйнө"
 
 msgid "Luxury"
-msgstr "Luxury"
+msgstr "Люкс"
 
 msgid "Repairs"
-msgstr "Repairs"
+msgstr "Оңдоо"
 
 msgid "Insurance"
-msgstr "Insurance"
+msgstr "Камсыздандыруу"
 
 msgid "Celebration"
-msgstr "Celebration"
+msgstr "Майрам"
 
 msgid "General"
-msgstr "General"
+msgstr "Жалпы"
 
 msgid "Type a currency code or name"
 msgstr "Type a currency code or name"

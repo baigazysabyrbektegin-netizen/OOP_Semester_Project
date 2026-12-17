@@ -298,3 +298,15 @@ class KyrgyzPageTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
             follow=True,
         )
         self.assertContains(response, "Жазылды: Чыгым")
+
+    def test_default_categories_and_icons(self):
+        from tracker.models import Category
+
+        own = Category.objects.create(owner=self.user, name="Eating Out", kind="expense")
+        with translation.override("ky"):
+            self.assertEqual(self.eating_out.display_name, "Кафе жана ресторандар")
+            self.assertEqual(str(self.salary), "Айлык акы")
+            self.assertEqual(own.display_name, "Eating Out")  # a user's own name is kept as typed
+        self.record("9.00", category=self.eating_out)
+        self.assertContains(self.client.get(reverse("dashboard")), "Кафе жана ресторандар")
+        self.assertContains(self.client.get(reverse("category-create")), "Үй жаныбарлары")
