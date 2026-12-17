@@ -1307,19 +1307,19 @@ msgid "Will auto-convert from %(from)s to %(to)s on %(account)s (1 %(from)s = %(
 msgstr "%(from)s валютасынан %(to)s валютасына «%(account)s» эсебине автоматтык түрдө которулат (1 %(from)s = %(rate)s %(to)s)"
 
 msgid "M j"
-msgstr "M j"
+msgstr "j M"
 
 msgid "M j, Y"
-msgstr "M j, Y"
+msgstr "j M Y"
 
 msgid "M j, Y H:i"
-msgstr "M j, Y H:i"
+msgstr "j M Y, H:i"
 
 msgid "l, F j, Y"
-msgstr "l, F j, Y"
+msgstr "l, j E Y ж."
 
 msgid "F j, Y"
-msgstr "F j, Y"
+msgstr "j E Y ж."
 
 # --- Post-merge dashboard and settings --------------------------------------
 msgid "%(month)s expenses %(amount)s"

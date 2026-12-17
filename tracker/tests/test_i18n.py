@@ -316,3 +316,13 @@ class KyrgyzPageTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         strings = response.context["JS_STRINGS"]
         self.assertEqual(strings["noCurrencies"], "Дал келген валюта жок")
         self.assertEqual(strings["currencyPlaceholder"], "Валютанын кодун же аталышын жазыңыз")
+
+    def test_dates_use_kyrgyz_formats(self):
+        from datetime import date
+
+        from django.template import Context, Template
+
+        template = Template('{% load i18n %}{{ day|date:_("M j, Y") }} | {{ day|date:_("l, F j, Y") }}')
+        with translation.override("ky"):
+            text = template.render(Context({"day": date(2026, 12, 16)}))
+        self.assertEqual(text, "16 Дек 2026 | Шаршемби, 16 Декабрь 2026 ж.")
