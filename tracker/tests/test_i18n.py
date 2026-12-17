@@ -267,3 +267,14 @@ class KyrgyzPageTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         admin_page = self.client.get(reverse("manage-dashboard"))
         self.assertContains(admin_page, "Колдонуучулар")
         self.assertNotContains(admin_page, "Open Django admin")
+
+    def test_form_labels_and_errors(self):
+        response = self.client.post(
+            reverse("account-create"),
+            {"name": "Wallet", "kind": "cash", "currency": "USD", "credit_limit": "0", "opening_balance": "0"},
+        )
+        self.assertContains(response, "Баштапкы баланс")
+        self.assertContains(response, "Сизде мындай аталыштагы эсеп мурунтан эле бар.")
+        listing = self.client.get(reverse("transaction-list"), {"min_amount": "5", "max_amount": "1"})
+        self.assertContains(listing, "Адегенде жаңылары")
+        self.assertContains(listing, "Максимум минимумдан чоң болушу керек.")

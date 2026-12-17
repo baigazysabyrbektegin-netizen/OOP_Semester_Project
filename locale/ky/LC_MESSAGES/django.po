@@ -721,10 +721,10 @@ msgid "Go to the dashboard"
 msgstr "Башкы бетке өтүү"
 
 msgid "The date cannot be in the future."
-msgstr "The date cannot be in the future."
+msgstr "Күн келечекте боло албайт."
 
 msgid "This record is still in use and cannot be deleted."
-msgstr "This record is still in use and cannot be deleted."
+msgstr "Бул жазуу дагы эле колдонулууда, аны өчүрүүгө болбойт."
 
 msgid "Cash"
 msgstr "Накталай"
@@ -742,37 +742,37 @@ msgid "Overdraft / credit limit"
 msgstr "Овердрафт / кредиттик лимит"
 
 msgid "How far below zero this account may go. Cash accounts must use 0."
-msgstr "How far below zero this account may go. Cash accounts must use 0."
+msgstr "Бул эсептин балансы нөлдөн канчага чейин төмөн түшө алат. Накталай эсептер үчүн 0 коюңуз."
 
 msgid "This account still has transactions. Delete or move them before deleting the account."
-msgstr "This account still has transactions. Delete or move them before deleting the account."
+msgstr "Бул эсепте дагы эле операциялар бар. Эсепти өчүрүүдөн мурун аларды өчүрүңүз же башка эсепке которуңуз."
 
 msgid "No overdraft allowed"
-msgstr "No overdraft allowed"
+msgstr "Овердрафтка уруксат жок"
 
 msgid "Overdraft up to %(amount)s"
-msgstr "Overdraft up to %(amount)s"
+msgstr "%(amount)s чейин овердрафт"
 
 msgid "Credit limit %(amount)s"
-msgstr "Credit limit %(amount)s"
+msgstr "Кредиттик лимит %(amount)s"
 
 msgid "%(account)s only has %(available)s available, so %(amount)s cannot be taken from it."
-msgstr "%(account)s only has %(available)s available, so %(amount)s cannot be taken from it."
+msgstr "«%(account)s» эсебинде болгону %(available)s бар, ошондуктан андан %(amount)s алууга болбойт."
 
 msgid "Not enough cash in %(account)s: you have %(balance)s."
-msgstr "Not enough cash in %(account)s: you have %(balance)s."
+msgstr "«%(account)s» эсебинде накталай акча жетишсиз: сизде %(balance)s бар."
 
 msgid "%(account)s would go past its overdraft: only %(available)s is available (balance plus overdraft)."
-msgstr "%(account)s would go past its overdraft: only %(available)s is available (balance plus overdraft)."
+msgstr "«%(account)s» эсеби овердрафттын чегинен чыгып кетет: болгону %(available)s жеткиликтүү (баланс плюс овердрафт)."
 
 msgid "This would exceed the credit limit of %(account)s: only %(available)s of credit is left."
-msgstr "This would exceed the credit limit of %(account)s: only %(available)s of credit is left."
+msgstr "Бул «%(account)s» кредиттик лимитинен ашат: болгону %(available)s кредит калды."
 
 msgid "Cash accounts cannot have an overdraft or credit limit."
-msgstr "Cash accounts cannot have an overdraft or credit limit."
+msgstr "Накталай эсептерде овердрафт же кредиттик лимит болбойт."
 
 msgid "The limit must cover the current balance of %(balance)s."
-msgstr "The limit must cover the current balance of %(balance)s."
+msgstr "Лимит учурдагы %(balance)s балансты жабышы керек."
 
 msgctxt "transaction kind"
 msgid "Expense"
@@ -783,211 +783,211 @@ msgid "Income"
 msgstr "Киреше"
 
 msgid "Leave empty for a default category shared by all users."
-msgstr "Leave empty for a default category shared by all users."
+msgstr "Бардык колдонуучуларга жалпы негизги категория үчүн бош калтырыңыз."
 
 msgid "Choose an icon shown next to the category name."
-msgstr "Choose an icon shown next to the category name."
+msgstr "Категориянын аталышынын жанында көрсөтүлө турган белгини тандаңыз."
 
 msgid "Use a hex colour such as #6366F1."
-msgstr "Use a hex colour such as #6366F1."
+msgstr "Түстү HEX форматында жазыңыз, мисалы #6366F1."
 
 msgid "This category is used by existing transactions, so it cannot be deleted. Move those transactions to another category first."
-msgstr "This category is used by existing transactions, so it cannot be deleted. Move those transactions to another category first."
+msgstr "Бул категория операцияларда колдонулуп жатат, ошондуктан аны өчүрүүгө болбойт. Адегенде ал операцияларды башка категорияга которуңуз."
 
 msgid "categories"
-msgstr "categories"
+msgstr "категориялар"
 
 msgid "Pick an income category."
-msgstr "Pick an income category."
+msgstr "Киреше категориясын тандаңыз."
 
 msgid "Pick an expense category."
-msgstr "Pick an expense category."
+msgstr "Чыгым категориясын тандаңыз."
 
 msgid "Stored as the first day of the month."
-msgstr "Stored as the first day of the month."
+msgstr "Айдын биринчи күнү катары сакталат."
 
 msgid "Budgets can only be set for expense categories."
-msgstr "Budgets can only be set for expense categories."
+msgstr "Бюджетти чыгым категориялары үчүн гана коюуга болот."
 
 msgid "Dashboard totals and charts are combined and shown in this currency."
-msgstr "Dashboard totals and charts are combined and shown in this currency."
+msgstr "Башкы беттеги жыйынтыктар жана графиктер ушул валютада бириктирилип көрсөтүлөт."
 
 msgid "Opening balance"
-msgstr "Opening balance"
+msgstr "Баштапкы баланс"
 
 msgid "In the selected currency. Use a negative number for credit card debt."
-msgstr "In the selected currency. Use a negative number for credit card debt."
+msgstr "Тандалган валютада. Кредиттик карта боюнча карыз үчүн терс сан жазыңыз."
 
 msgid "e.g. Main bank account"
-msgstr "e.g. Main bank account"
+msgstr "мисалы, Негизги банк эсеби"
 
 msgctxt "object name"
 msgid "Name"
 msgstr "Аты"
 
 msgid "Kind"
-msgstr "Kind"
+msgstr "Түрү"
 
 msgid "Currency"
-msgstr "Currency"
+msgstr "Валюта"
 
 msgid "In the selected currency. Cash accounts must use 0."
-msgstr "In the selected currency. Cash accounts must use 0."
+msgstr "Тандалган валютада. Накталай эсептер үчүн 0 коюңуз."
 
 msgid "You already have an account with this name."
-msgstr "You already have an account with this name."
+msgstr "Сизде мындай аталыштагы эсеп мурунтан эле бар."
 
 msgid "The balance cannot be lower than the overdraft / credit limit allows."
-msgstr "The balance cannot be lower than the overdraft / credit limit allows."
+msgstr "Баланс овердрафт / кредиттик лимит уруксат бергенден төмөн боло албайт."
 
 msgid "The currency cannot change after transactions have been recorded."
-msgstr "The currency cannot change after transactions have been recorded."
+msgstr "Операциялар жазылгандан кийин валютаны өзгөртүүгө болбойт."
 
 msgid "Icon"
-msgstr "Icon"
+msgstr "Белги"
 
 msgid "Color"
-msgstr "Color"
+msgstr "Түс"
 
 msgid "A category with this name and type already exists."
-msgstr "A category with this name and type already exists."
+msgstr "Мындай аталыштагы жана түрдөгү категория мурунтан эле бар."
 
 msgid "The type cannot change while transactions use this category."
-msgstr "The type cannot change while transactions use this category."
+msgstr "Бул категория операцияларда колдонулуп жатканда анын түрүн өзгөртүүгө болбойт."
 
 msgid "Pick any currency. If it differs from the account currency, it converts automatically."
-msgstr "Pick any currency. If it differs from the account currency, it converts automatically."
+msgstr "Каалаган валютаны тандаңыз. Эгер ал эсептин валютасынан башка болсо, сумма автоматтык түрдө которулат."
 
 msgid "Optional, separated by commas – e.g. travel, work"
-msgstr "Optional, separated by commas – e.g. travel, work"
+msgstr "Милдеттүү эмес, үтүр менен бөлүңүз – мисалы: сапар, жумуш"
 
 msgid "travel, work"
-msgstr "travel, work"
+msgstr "сапар, жумуш"
 
 msgid "e.g. Weekly groceries"
-msgstr "e.g. Weekly groceries"
+msgstr "мисалы, Апталык азык-түлүк"
 
 msgid "Anything worth remembering…"
-msgstr "Anything worth remembering…"
+msgstr "Эстеп калууга татыктуу нерселер…"
 
 msgid "Converted automatically when the transaction currency differs from the account."
-msgstr "Converted automatically when the transaction currency differs from the account."
+msgstr "Операциянын валютасы эсептин валютасынан башка болсо, автоматтык түрдө которулат."
 
 msgid "Choose an account"
-msgstr "Choose an account"
+msgstr "Эсепти тандаңыз"
 
 msgid "Choose a category"
-msgstr "Choose a category"
+msgstr "Категорияны тандаңыз"
 
 msgid "Each tag can be at most 30 characters long."
-msgstr "Each tag can be at most 30 characters long."
+msgstr "Ар бир тег 30 белгиден ашпашы керек."
 
 msgid "Use at most 8 tags."
-msgstr "Use at most 8 tags."
+msgstr "8 тегден ашык колдонбоңуз."
 
 msgid "Pick an income category for this transaction."
-msgstr "Pick an income category for this transaction."
+msgstr "Бул операция үчүн киреше категориясын тандаңыз."
 
 msgid "Pick an expense category for this transaction."
-msgstr "Pick an expense category for this transaction."
+msgstr "Бул операция үчүн чыгым категориясын тандаңыз."
 
 msgid "Converted amount in %(currency)s is too small (rounds to %(zero)s). Enter a larger amount."
-msgstr "Converted amount in %(currency)s is too small (rounds to %(zero)s). Enter a larger amount."
+msgstr "%(currency)s валютасына которулган сумма өтө аз (%(zero)s чейин тегеректелет). Чоңураак сумма жазыңыз."
 
 msgid "Month"
-msgstr "Month"
+msgstr "Ай"
 
 msgid "Monthly limit"
-msgstr "Monthly limit"
+msgstr "Айлык лимит"
 
 msgid "Choose an expense category"
-msgstr "Choose an expense category"
+msgstr "Чыгым категориясын тандаңыз"
 
 msgid "Only expenses in this currency count toward the limit."
-msgstr "Only expenses in this currency count toward the limit."
+msgstr "Лимитке ушул валютадагы чыгымдар гана эсептелет."
 
 msgid "You already have a %(category)s budget in %(currency)s for %(month)s."
-msgstr "You already have a %(category)s budget in %(currency)s for %(month)s."
+msgstr "Сизде %(month)s үчүн %(currency)s валютасында «%(category)s» бюджети мурунтан эле бар."
 
 msgid "Newest first"
-msgstr "Newest first"
+msgstr "Адегенде жаңылары"
 
 msgid "Oldest first"
-msgstr "Oldest first"
+msgstr "Адегенде эскилери"
 
 msgid "Largest amount"
-msgstr "Largest amount"
+msgstr "Адегенде чоң суммалар"
 
 msgid "Smallest amount"
-msgstr "Smallest amount"
+msgstr "Адегенде кичине суммалар"
 
 msgid "Description A–Z"
-msgstr "Description A–Z"
+msgstr "Түшүндүрмө А–Я"
 
 msgid "Search description, note or tag…"
-msgstr "Search description, note or tag…"
+msgstr "Түшүндүрмө, эскертүү же тег боюнча издөө…"
 
 msgid "All types"
-msgstr "All types"
+msgstr "Бардык түрлөр"
 
 msgid "All currencies"
-msgstr "All currencies"
+msgstr "Бардык валюталар"
 
 msgid "All categories"
-msgstr "All categories"
+msgstr "Бардык категориялар"
 
 msgid "From"
-msgstr "From"
+msgstr "Башталышы"
 
 msgid "To"
-msgstr "To"
+msgstr "Аягы"
 
 msgid "Min amount"
-msgstr "Min amount"
+msgstr "Мин. сумма"
 
 msgid "Max amount"
-msgstr "Max amount"
+msgstr "Макс. сумма"
 
 msgid "Sort"
-msgstr "Sort"
+msgstr "Иреттөө"
 
 msgid "Compared in each transaction's account currency; filter by currency for a single unit."
-msgstr "Compared in each transaction's account currency; filter by currency for a single unit."
+msgstr "Ар бир операциянын эсеп валютасында салыштырылат; бир валюта үчүн валюта боюнча чыпкалаңыз."
 
 msgid "The end date must be after the start date."
-msgstr "The end date must be after the start date."
+msgstr "Аяктоо күнү башталуу күнүнөн кийин болушу керек."
 
 msgid "The maximum must be larger than the minimum."
-msgstr "The maximum must be larger than the minimum."
+msgstr "Максимум минимумдан чоң болушу керек."
 
 msgid "Your name"
-msgstr "Your name"
+msgstr "Атыңыз"
 
 msgid "Used only to identify your account."
-msgstr "Used only to identify your account."
+msgstr "Аккаунтуңузду аныктоо үчүн гана колдонулат."
 
 msgid "Your dashboard totals and starter wallet will use this currency. You can change it later."
-msgstr "Your dashboard totals and starter wallet will use this currency. You can change it later."
+msgstr "Башкы беттеги жыйынтыктар жана баштапкы капчык ушул валютада болот. Аны кийин өзгөртсөңүз болот."
 
 msgid "An account with this email already exists."
-msgstr "An account with this email already exists."
+msgstr "Мындай электрондук почта менен аккаунт мурунтан эле бар."
 
 msgid "Search"
 msgstr "Издөө"
 
 msgid "%(currency)s amounts must be whole units."
-msgstr "%(currency)s amounts must be whole units."
+msgstr "%(currency)s суммалары бүтүн сан болушу керек."
 
 msgid "%(currency)s amounts can have at most %(places)s decimal place."
 msgid_plural "%(currency)s amounts can have at most %(places)s decimal places."
-msgstr[0] "%(currency)s amounts can have at most %(places)s decimal place."
-msgstr[1] "%(currency)s amounts can have at most %(places)s decimal places."
+msgstr[0] "%(currency)s суммаларында үтүрдөн кийин %(places)s белгиден ашпашы керек."
+msgstr[1] "%(currency)s суммаларында үтүрдөн кийин %(places)s белгиден ашпашы керек."
 
 msgid "Automatic conversion is not available for currency %(code)s."
-msgstr "Automatic conversion is not available for currency %(code)s."
+msgstr "%(code)s валютасы үчүн автоматтык которуу жеткиликсиз."
 
 msgid "Automatic conversion is not available for this currency."
-msgstr "Automatic conversion is not available for this currency."
+msgstr "Бул валюта үчүн автоматтык которуу жеткиликсиз."
 
 msgid "You can only delete your own transactions."
 msgstr "You can only delete your own transactions."
