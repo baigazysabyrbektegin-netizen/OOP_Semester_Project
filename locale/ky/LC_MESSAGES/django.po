@@ -14,7 +14,7 @@ msgid "Language"
 msgstr "Тил"
 
 msgid "%(APP_NAME)s – a personal expense and budget tracker."
-msgstr "%(APP_NAME)s – a personal expense and budget tracker."
+msgstr "%(APP_NAME)s – жеке чыгымдарды жана бюджетти эсепке алуу."
 
 msgid "Skip to content"
 msgstr "Негизги мазмунга өтүү"
@@ -104,7 +104,7 @@ msgid "Record what comes in, what goes out, and how much you have left in each b
 msgstr "Кирген, чыккан акчаңызды жана ар бир бюджетте канча каражат калганын жазыңыз."
 
 msgid "Create an account"
-msgstr "Create an account"
+msgstr "Аккаунт түзүү"
 
 msgid "Example budget"
 msgstr "Бюджет мисалы"
@@ -134,7 +134,7 @@ msgid "Budget remaining"
 msgstr "Бюджетте калды"
 
 msgid "Eating out is $12.50 over budget."
-msgstr "Eating out is $12.50 over budget."
+msgstr "Кафе жана ресторандар: бюджеттен $12.50 ашты."
 
 msgid "What you can track"
 msgstr "Кандай көрсөткүчтөрдү көзөмөлдөйсүз"
@@ -230,7 +230,7 @@ msgid "Choose your standard currency"
 msgstr "Негизги валютаны тандаңыз"
 
 msgid "Dashboard totals and charts automatically convert spending from any currency (such as KGS, PKR, INR, or EUR) into one combined total."
-msgstr "Dashboard totals and charts automatically convert spending from any currency (such as KGS, PKR, INR, or EUR) into one combined total."
+msgstr "Башкы беттеги жыйынтыктар жана графиктер каалаган валютадагы (мисалы, KGS, PKR, INR же EUR) чыгымдарды автоматтык түрдө бир жалпы суммага которот."
 
 msgid "Set standard currency"
 msgstr "Негизги валютаны коюу"
@@ -281,10 +281,10 @@ msgid "Expenses %(amount)s"
 msgstr "Чыгымдар %(amount)s"
 
 msgid "%(count)s set"
-msgstr "%(count)s set"
+msgstr "Белгиленди: %(count)s"
 
 msgid "%(count)s over limit"
-msgstr "%(count)s over limit"
+msgstr "Лимиттен ашты: %(count)s"
 
 msgid "All on track"
 msgstr "Баары план боюнча"
@@ -343,20 +343,20 @@ msgstr "Көрсөтүлүүдө"
 
 msgid "%(counter)s transaction"
 msgid_plural "%(counter)s transactions"
-msgstr[0] "%(counter)s transaction"
-msgstr[1] "%(counter)s transactions"
+msgstr[0] "%(counter)s операция"
+msgstr[1] "%(counter)s операция"
 
 msgid "Income · %(code)s"
-msgstr "Income · %(code)s"
+msgstr "Киреше · %(code)s"
 
 msgid "Expenses · %(code)s"
-msgstr "Expenses · %(code)s"
+msgstr "Чыгымдар · %(code)s"
 
 msgid "Net · %(code)s"
-msgstr "Net · %(code)s"
+msgstr "Жыйынтык · %(code)s"
 
 msgid "incl. %(sources)s"
-msgstr "incl. %(sources)s"
+msgstr "анын ичинде %(sources)s"
 
 msgid "Date"
 msgstr "Күн"
@@ -437,19 +437,19 @@ msgid "How the rules work"
 msgstr "Эрежелер кантип иштейт"
 
 msgid "<strong>Any currency</strong> can be entered and converts automatically into the selected account's currency."
-msgstr "<strong>Any currency</strong> can be entered and converts automatically into the selected account's currency."
+msgstr "<strong>Каалаган валютаны</strong> киргизсеңиз болот – сумма тандалган эсептин валютасына автоматтык түрдө которулат."
 
 msgid "<strong>Cash</strong> can't go below zero."
-msgstr "<strong>Cash</strong> can't go below zero."
+msgstr "<strong>Накталай акча</strong> нөлдөн төмөн түшө албайт."
 
 msgid "<strong>Bank accounts</strong> may use their overdraft."
-msgstr "<strong>Bank accounts</strong> may use their overdraft."
+msgstr "<strong>Банк эсептери</strong> овердрафтты колдоно алат."
 
 msgid "<strong>Credit cards</strong> can spend up to their credit limit."
-msgstr "<strong>Credit cards</strong> can spend up to their credit limit."
+msgstr "<strong>Кредиттик карталар</strong> кредиттик лимиттин чегинде гана сарптай алат."
 
 msgid "<strong>Strict budgets</strong> need a reason above the monthly limit. Enter it under Budget exception."
-msgstr "<strong>Strict budgets</strong> need a reason above the monthly limit. Enter it under Budget exception."
+msgstr "<strong>Катуу бюджеттерде</strong> айлык лимиттен ашкан чыгым үчүн себеп керек. Аны «Бюджеттен ашуу» бөлүмүнө жазыңыз."
 
 msgid "Need a new category?"
 msgstr "Жаңы категория керекпи?"
@@ -491,7 +491,7 @@ msgid "edited %(ago)s ago"
 msgstr "%(ago)s мурун өзгөртүлдү"
 
 msgid "Each account type follows its own spending rule."
-msgstr "Each account type follows its own spending rule."
+msgstr "Ар бир эсеп түрүнүн өзүнүн чыгым эрежеси бар."
 
 msgid "New account"
 msgstr "Жаңы эсеп"
@@ -503,34 +503,34 @@ msgid "Available · %(code)s"
 msgstr "Жеткиликтүү · %(code)s"
 
 msgid "%(percent)s%% of the credit limit used"
-msgstr "%(percent)s%% of the credit limit used"
+msgstr "Кредиттик лимиттин %(percent)s%% колдонулду"
 
 msgid "No accounts yet"
-msgstr "No accounts yet"
+msgstr "Азырынча эсептер жок"
 
 msgid "Add a wallet, bank account or credit card."
-msgstr "Add a wallet, bank account or credit card."
+msgstr "Капчык, банк эсебин же кредиттик картаны кошуңуз."
 
 msgid "All accounts"
-msgstr "All accounts"
+msgstr "Бардык эсептер"
 
 msgid "Balance · %(code)s"
-msgstr "Balance · %(code)s"
+msgstr "Баланс · %(code)s"
 
 msgid "Available to spend"
 msgstr "Сарптага жетет"
 
 msgid "%(percent)s%% of limit used"
-msgstr "%(percent)s%% of limit used"
+msgstr "Лимиттин %(percent)s%% колдонулду"
 
 msgid "Latest transactions"
 msgstr "Акыркы операциялар"
 
 msgid "See all %(count)s"
-msgstr "See all %(count)s"
+msgstr "Баарын көрүү (%(count)s)"
 
 msgid "No transactions in this account yet."
-msgstr "No transactions in this account yet."
+msgstr "Бул эсепте азырынча операциялар жок."
 
 msgid "Planning"
 msgstr "Пландаштыруу"
@@ -542,13 +542,13 @@ msgid "New budget"
 msgstr "Жаңы бюджет"
 
 msgid "Total for %(month)s · %(code)s"
-msgstr "Total for %(month)s · %(code)s"
+msgstr "Жыйынтык: %(month)s · %(code)s"
 
 msgid "of %(amount)s"
-msgstr "of %(amount)s"
+msgstr "%(amount)s ичинен"
 
 msgid "%(percent)s%% used"
-msgstr "%(percent)s%% used"
+msgstr "%(percent)s%% колдонулду"
 
 msgid "Over budget"
 msgstr "Бюджеттен ашты"
@@ -560,16 +560,16 @@ msgid "On track"
 msgstr "Жоспордо"
 
 msgid "%(amount)s left"
-msgstr "%(amount)s left"
+msgstr "%(amount)s калды"
 
 msgid "%(amount)s over"
-msgstr "%(amount)s over"
+msgstr "%(amount)s ашыкча"
 
 msgid "Unspent money carried over from last month"
-msgstr "Unspent money carried over from last month"
+msgstr "Өткөн айдан калган, сарпталбаган акча"
 
 msgid "+%(amount)s rolled over"
-msgstr "+%(amount)s rolled over"
+msgstr "+%(amount)s которулду"
 
 msgid "See transactions"
 msgstr "Операцияларды көрүү"
@@ -584,7 +584,7 @@ msgid "No budgets for this month"
 msgstr "Бул айга бюджет жок"
 
 msgid "Set a spending limit for a category and choose how strict it should be."
-msgstr "Set a spending limit for a category and choose how strict it should be."
+msgstr "Категория үчүн чыгым лимитин коюп, анын канчалык катуу болорун тандаңыз."
 
 msgid "Create a budget"
 msgstr "Бюджет түзүү"
@@ -602,34 +602,34 @@ msgid "Rollover"
 msgstr "Көчүрүлүү"
 
 msgid "Add a reason when you record an expense above the monthly limit."
-msgstr "Add a reason when you record an expense above the monthly limit."
+msgstr "Айлык лимиттен ашкан чыгымды жазганда себебин көрсөтүңүз."
 
 msgid "Lets you go over the limit, but warns you when you do."
-msgstr "Lets you go over the limit, but warns you when you do."
+msgstr "Лимиттен ашууга уруксат берет, бирок бул тууралуу эскертет."
 
 msgid "Flexible, plus last month's unspent money is added to this month."
-msgstr "Flexible, plus last month's unspent money is added to this month."
+msgstr "Ийкемдүү бюджеттей, кошумча өткөн айдын сарпталбаган калдыгы ушул айга кошулат."
 
 msgid "Set a monthly limit for one expense category."
-msgstr "Set a monthly limit for one expense category."
+msgstr "Бир чыгым категориясы үчүн айлык лимит коюңуз."
 
 msgid "Budget policy"
-msgstr "Budget policy"
+msgstr "Бюджет түрү"
 
 msgid "Save an over-limit expense with a written reason."
-msgstr "Save an over-limit expense with a written reason."
+msgstr "Лимиттен ашкан чыгым жазуу жүзүндөгү себеп менен гана сакталат."
 
 msgid "Show a warning when spending exceeds the limit."
-msgstr "Show a warning when spending exceeds the limit."
+msgstr "Чыгымдар лимиттен ашканда эскертүү көрсөтөт."
 
 msgid "Adds last month's unspent money to this month."
-msgstr "Adds last month's unspent money to this month."
+msgstr "Өткөн айдын сарпталбаган калдыгын ушул айга кошот."
 
 msgid "Save budget"
 msgstr "Бюджетти сактоо"
 
 msgid "Default categories are shared by everyone. Add your own for anything else."
-msgstr "Default categories are shared by everyone. Add your own for anything else."
+msgstr "Негизги категориялар баарына жалпы. Калганы үчүн өзүңүздүкүн кошуңуз."
 
 msgid "New category"
 msgstr "Жаңы категория"
@@ -647,45 +647,45 @@ msgid "Yours"
 msgstr "Сиздики"
 
 msgid "Managed by administrators"
-msgstr "Managed by administrators"
+msgstr "Администраторлор башкарат"
 
 msgid "Shared"
 msgstr "Жалпы"
 
 msgid "Delete %(name)s"
-msgstr "Delete %(name)s"
+msgstr "Өчүрүү: %(name)s"
 
 msgid "Administrators only"
-msgstr "Administrators only"
+msgstr "Администраторлор үчүн гана"
 
 msgid "Manage the shared default categories and see how the app is used."
-msgstr "Manage the shared default categories and see how the app is used."
+msgstr "Жалпы негизги категорияларды башкарып, колдонмо кантип колдонулуп жатканын көрүңүз."
 
 msgid "Open Django admin"
-msgstr "Open Django admin"
+msgstr "Django админкасын ачуу"
 
 msgid "Users"
-msgstr "Users"
+msgstr "Колдонуучулар"
 
 msgid "Default categories"
-msgstr "Default categories"
+msgstr "Негизги категориялар"
 
 msgid "used %(counter)s time"
 msgid_plural "used %(counter)s times"
-msgstr[0] "used %(counter)s time"
-msgstr[1] "used %(counter)s times"
+msgstr[0] "%(counter)s жолу колдонулду"
+msgstr[1] "%(counter)s жолу колдонулду"
 
 msgid "User"
-msgstr "User"
+msgstr "Колдонуучу"
 
 msgid "Joined"
-msgstr "Joined"
+msgstr "Катталган"
 
 msgid "Admin"
-msgstr "Admin"
+msgstr "Админ"
 
 msgid "no email"
-msgstr "no email"
+msgstr "почта жок"
 
 msgid "Save"
 msgstr "Сактоо"
@@ -700,22 +700,22 @@ msgid "This cannot be undone."
 msgstr "Муну артка кайтаруу мүмкүн эмес."
 
 msgid "You don't have access to this page"
-msgstr "You don't have access to this page"
+msgstr "Бул баракчага кирүүгө уруксатыңыз жок"
 
 msgid "This area is for administrators only, or the record belongs to someone else."
-msgstr "This area is for administrators only, or the record belongs to someone else."
+msgstr "Бул бөлүм администраторлор үчүн гана, же жазуу башка колдонуучуга таандык."
 
 msgid "Page not found"
 msgstr "Барак табылган жок"
 
 msgid "The page or record you are looking for doesn't exist, or it belongs to another user."
-msgstr "The page or record you are looking for doesn't exist, or it belongs to another user."
+msgstr "Сиз издеген баракча же жазуу жок, же ал башка колдонуучуга таандык."
 
 msgid "Something went wrong"
 msgstr "Бир жерден ката кетти"
 
 msgid "An unexpected error happened. Please try again in a moment."
-msgstr "An unexpected error happened. Please try again in a moment."
+msgstr "Күтүлбөгөн ката кетти. Бир аздан кийин кайра аракет кылыңыз."
 
 msgid "Go to the dashboard"
 msgstr "Башкы бетке өтүү"

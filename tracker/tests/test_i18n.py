@@ -249,3 +249,21 @@ class RussianPageTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         with translation.override("ru"):
             text = template.render(Context({"day": date(2026, 12, 16)}))
         self.assertEqual(text, "16 дек 2026 | Среда, 16 декабря 2026")
+
+
+class KyrgyzPageTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
+    """Pages, forms and messages are in Kyrgyz once Kyrgyz is chosen."""
+
+    def setUp(self):
+        super().setUp()
+        self.client.force_login(self.user)
+        self.client.cookies[settings.LANGUAGE_COOKIE_NAME] = "ky"
+
+    def test_page_text(self):
+        self.assertContains(self.client.get(reverse("budget-list")), "Категория үчүн чыгым лимитин коюп")
+        self.assertContains(self.client.get(reverse("category-list")), "Негизги категориялар баарына жалпы.")
+        self.assertContains(self.client.get(reverse("account-list")), "Ар бир эсеп түрүнүн өзүнүн чыгым эрежеси бар.")
+        self.client.force_login(self.staff)
+        admin_page = self.client.get(reverse("manage-dashboard"))
+        self.assertContains(admin_page, "Колдонуучулар")
+        self.assertNotContains(admin_page, "Open Django admin")
