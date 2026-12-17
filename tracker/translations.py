@@ -5,7 +5,8 @@ which is not installed on most Windows machines. These small classes do the
 same job in pure Python so the project can be set up with ``pip`` alone:
 
 * ``PoEntry``   - one translatable message (singular or plural).
-* ``PoCatalog`` - parses a ``.po`` file into entries.
+* ``PoCatalog`` - parses a ``.po`` file into entries and finds entries
+                  that are missing or were only copied from the English.
 * ``MoWriter``  - turns a catalogue into the binary ``.mo`` format that
                   Python's ``gettext`` module (and therefore Django) reads.
 * ``MessageExtractor`` - finds every string marked for translation in the
@@ -24,6 +25,18 @@ from pathlib import Path
 
 MO_MAGIC = 0x950412DE
 CONTEXT_SEPARATOR = "\x04"
+# A translator writes "#, same-as-source" above an entry whose English text is
+# meant to stay unchanged (a brand name, for example).
+SAME_AS_SOURCE_FLAG = "same-as-source"
+# Parts of a message that are never translated: placeholders, HTML tags and
+# upper-case codes such as currency codes.
+_NOT_WORDS = re.compile(r"%\(\w+\)[sd]|%%|\{\{.*?\}\}|<[^>]+>|\b[A-Z]{2,}\b")
+_WORD = re.compile(r"[A-Za-z]{2,}")
+
+
+def has_words(text: str) -> bool:
+    """True if ``text`` contains English words that a translator should translate."""
+    return bool(_WORD.search(_NOT_WORDS.sub(" ", text)))
 
 
 class PoSyntaxError(ValueError):
@@ -56,6 +69,18 @@ class PoEntry:
         if self.msgid_plural is not None:
             return bool(self.msgstr_plural) and all(self.msgstr_plural.values())
         return bool(self.msgstr)
+
+    @property
+    def is_copy_of_source(self) -> bool:
+        """The "translation" is just the English text pasted back in."""
+        if not self.is_translated or SAME_AS_SOURCE_FLAG in self.flags:
+            return False
+        if self.msgid_plural is not None:
+            sources = {self.msgid, self.msgid_plural}
+            copied = all(text in sources for text in self.msgstr_plural.values())
+        else:
+            copied = self.msgstr == self.msgid
+        return copied and has_words(self.msgid)
 
     @property
     def key(self) -> str:
@@ -172,6 +197,10 @@ class PoCatalog:
             for entry in self.entries
             if entry.is_header or (entry.is_translated and not entry.is_fuzzy)
         ]
+
+    def copied_from_source(self) -> list[PoEntry]:
+        """Entries whose translation is still the untranslated English text."""
+        return [entry for entry in self.messages() if entry.is_copy_of_source]
 
     def lookup(self, msgid: str, msgctxt: str | None = None) -> PoEntry | None:
         for entry in self.entries:

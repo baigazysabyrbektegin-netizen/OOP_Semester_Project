@@ -114,8 +114,11 @@ have, so the project includes its own pure-Python compiler:
 python manage.py compile_translations --check
 ```
 
-The test suite fails if a marked string has no translation or if
-`django.mo` is out of date.
+The test suite fails if a marked string has no translation, if a
+translation is only the English text copied over, or if `django.mo` is out
+of date. For text that should really stay the same in every language (a
+brand name, for example), put `#, same-as-source` on the line above its
+`msgid`.
 
 ## Configuration
 
