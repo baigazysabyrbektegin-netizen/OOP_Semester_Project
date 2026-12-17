@@ -278,3 +278,23 @@ class KyrgyzPageTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         listing = self.client.get(reverse("transaction-list"), {"min_amount": "5", "max_amount": "1"})
         self.assertContains(listing, "Адегенде жаңылары")
         self.assertContains(listing, "Максимум минимумдан чоң болушу керек.")
+
+    def test_business_rule_and_view_messages(self):
+        from tracker.models import Budget
+
+        self.make_budget("50.00", policy=Budget.Policy.STRICT)
+        with translation.override("ky"):
+            warning = self.make_budget("10.00", category=self.eating_out).get_policy().evaluate(D("25.00"))
+            strict = Budget.objects.get(category=self.groceries).get_policy().evaluate(D("80.00"))
+        self.assertIn("ашып кеттиңиз", warning.message)
+        self.assertIn("Сактоо үчүн себебин жазыңыз.", strict.message)
+
+        response = self.client.post(
+            reverse("transaction-create"),
+            {
+                "kind": "expense", "amount": "5.00", "currency": "USD", "description": "Tea",
+                "category": self.eating_out.pk, "account": self.bank.pk, "date": self.today.isoformat(),
+            },
+            follow=True,
+        )
+        self.assertContains(response, "Жазылды: Чыгым")

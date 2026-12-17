@@ -990,171 +990,171 @@ msgid "Automatic conversion is not available for this currency."
 msgstr "Бул валюта үчүн автоматтык которуу жеткиликсиз."
 
 msgid "You can only delete your own transactions."
-msgstr "You can only delete your own transactions."
+msgstr "Өзүңүздүн операцияларыңызды гана өчүрө аласыз."
 
 msgid "Deleting this income would leave %(account)s without enough money for the expenses already paid from it. (%(reason)s)"
-msgstr "Deleting this income would leave %(account)s without enough money for the expenses already paid from it. (%(reason)s)"
+msgstr "Бул кирешени өчүрсөңүз, «%(account)s» эсебинде андан мурун төлөнгөн чыгымдар үчүн акча жетишпей калат. (%(reason)s)"
 
 msgid "Amount must be greater than zero."
-msgstr "Amount must be greater than zero."
+msgstr "Сумма нөлдөн чоң болушу керек."
 
 msgid "You can only use your own accounts."
-msgstr "You can only use your own accounts."
+msgstr "Өзүңүздүн эсептериңизди гана колдоно аласыз."
 
 msgid "You can only use your own or default categories."
-msgstr "You can only use your own or default categories."
+msgstr "Өзүңүздүн же негизги категорияларды гана колдоно аласыз."
 
 msgid "“%(category)s” is an income category; pick an expense category instead."
-msgstr "“%(category)s” is an income category; pick an expense category instead."
+msgstr "«%(category)s» – киреше категориясы; анын ордуна чыгым категориясын тандаңыз."
 
 msgid "“%(category)s” is an expense category; pick an income category instead."
-msgstr "“%(category)s” is an expense category; pick an income category instead."
+msgstr "«%(category)s» – чыгым категориясы; анын ордуна киреше категориясын тандаңыз."
 
 msgid "Heads up: you have now used %(percent)s%% of your %(category)s budget for this month."
-msgstr "Heads up: you have now used %(percent)s%% of your %(category)s budget for this month."
+msgstr "Көңүл буруңуз: бул айда «%(category)s» бюджетиңиздин %(percent)s%% колдонулду."
 
 msgid "A reason is required for expenses above the limit."
-msgstr "A reason is required for expenses above the limit."
+msgstr "Лимиттен ашкан чыгымдар үчүн себеп керек."
 
 msgid "This expense puts %(category)s %(excess)s over budget. Add a reason to save it."
-msgstr "This expense puts %(category)s %(excess)s over budget. Add a reason to save it."
+msgstr "Бул чыгым «%(category)s» бюджетинен %(excess)s ашат. Сактоо үчүн себебин жазыңыз."
 
 msgid "%(category)s is %(excess)s over budget. Your reason was saved."
-msgstr "%(category)s is %(excess)s over budget. Your reason was saved."
+msgstr "«%(category)s» бюджетинен %(excess)s ашты. Себебиңиз сакталды."
 
 msgid "Allows going over the limit, but warns you."
-msgstr "Allows going over the limit, but warns you."
+msgstr "Лимиттен ашууга уруксат берет, бирок эскертет."
 
 msgid "You are now %(excess)s over your %(category)s budget for this month."
-msgstr "You are now %(excess)s over your %(category)s budget for this month."
+msgstr "Бул айда «%(category)s» бюджетиңизден %(excess)s ашып кеттиңиз."
 
 msgid "Unspent money from last month is added to this month's limit."
-msgstr "Unspent money from last month is added to this month's limit."
+msgstr "Өткөн айдын сарпталбаган акчасы ушул айдын лимитине кошулат."
 
 msgid "Deleted."
-msgstr "Deleted."
+msgstr "Өчүрүлдү."
 
 msgid "Standard dashboard currency set to %(code)s."
-msgstr "Standard dashboard currency set to %(code)s."
+msgstr "Башкы беттин негизги валютасы: %(code)s."
 
 msgid "Choose a valid currency from the list."
-msgstr "Choose a valid currency from the list."
+msgstr "Тизмеден туура валютаны тандаңыз."
 
 msgid "Choose valid ISO currency codes."
-msgstr "Choose valid ISO currency codes."
+msgstr "Туура ISO валюта коддорун жазыңыз."
 
 msgid "Invalid amount."
-msgstr "Invalid amount."
+msgstr "Туура эмес сумма."
 
 msgid "Amount must be positive."
-msgstr "Amount must be positive."
+msgstr "Сумма оң сан болушу керек."
 
 msgid "Add an account first – transactions need an account to come from."
-msgstr "Add an account first – transactions need an account to come from."
+msgstr "Адегенде эсеп кошуңуз – ар бир операция кайсы бир эсепке байланат."
 
 msgid "%(kind)s of %(amount)s (converted from %(original)s) recorded."
-msgstr "%(kind)s of %(amount)s (converted from %(original)s) recorded."
+msgstr "Жазылды: %(kind)s, %(amount)s (%(original)s суммасынан которулду)."
 
 msgid "%(kind)s of %(amount)s recorded."
-msgstr "%(kind)s of %(amount)s recorded."
+msgstr "Жазылды: %(kind)s, %(amount)s."
 
 msgid "Transaction updated."
-msgstr "Transaction updated."
+msgstr "Операция жаңыртылды."
 
 msgid "Transaction deleted and the account balance was corrected."
-msgstr "Transaction deleted and the account balance was corrected."
+msgstr "Операция өчүрүлдү жана эсептин балансы оңдолду."
 
 msgctxt "object to delete"
 msgid "transaction"
-msgstr "transaction"
+msgstr "операция"
 
 msgctxt "object to delete"
 msgid "account"
-msgstr "account"
+msgstr "эсеп"
 
 msgctxt "object to delete"
 msgid "category"
-msgstr "category"
+msgstr "категория"
 
 msgctxt "object to delete"
 msgid "default category"
-msgstr "default category"
+msgstr "негизги категория"
 
 msgctxt "object to delete"
 msgid "budget"
-msgstr "budget"
+msgstr "бюджет"
 
 msgid "The account balance will be corrected automatically."
-msgstr "The account balance will be corrected automatically."
+msgstr "Эсептин балансы автоматтык түрдө оңдолот."
 
 msgid "Wallets, bank accounts and credit cards."
-msgstr "Wallets, bank accounts and credit cards."
+msgstr "Капчыктар, банк эсептери жана кредиттик карталар."
 
 msgid "Account “%(name)s” created."
-msgstr "Account “%(name)s” created."
+msgstr "«%(name)s» эсеби түзүлдү."
 
 msgid "Edit account"
-msgstr "Edit account"
+msgstr "Эсепти өзгөртүү"
 
 msgid "The balance itself changes only through transactions."
-msgstr "The balance itself changes only through transactions."
+msgstr "Баланстын өзү операциялар аркылуу гана өзгөрөт."
 
 msgid "Account updated."
-msgstr "Account updated."
+msgstr "Эсеп жаңыртылды."
 
 msgid "Account deleted."
-msgstr "Account deleted."
+msgstr "Эсеп өчүрүлдү."
 
 msgid "Accounts that still have transactions cannot be deleted."
-msgstr "Accounts that still have transactions cannot be deleted."
+msgstr "Операциялары бар эсептерди өчүрүүгө болбойт."
 
 msgid "Category “%(name)s” saved."
-msgstr "Category “%(name)s” saved."
+msgstr "«%(name)s» категориясы сакталды."
 
 msgid "Your own category, visible only to you."
-msgstr "Your own category, visible only to you."
+msgstr "Өзүңүздүн категорияңыз, аны сиз гана көрөсүз."
 
 msgid "Edit category"
-msgstr "Edit category"
+msgstr "Категорияны өзгөртүү"
 
 msgid "Category deleted."
-msgstr "Category deleted."
+msgstr "Категория өчүрүлдү."
 
 msgid "Categories used by transactions cannot be deleted. Budgets for it are removed."
-msgstr "Categories used by transactions cannot be deleted. Budgets for it are removed."
+msgstr "Операцияларда колдонулган категорияларды өчүрүүгө болбойт. Анын бюджеттери өчүрүлөт."
 
 msgid "New default category"
-msgstr "New default category"
+msgstr "Жаңы негизги категория"
 
 msgid "Shared with every user."
-msgstr "Shared with every user."
+msgstr "Бардык колдонуучуларга жалпы."
 
 msgid "Edit default category"
-msgstr "Edit default category"
+msgstr "Негизги категорияны өзгөртүү"
 
 msgid "Changes apply to every user."
-msgstr "Changes apply to every user."
+msgstr "Өзгөртүүлөр бардык колдонуучуларга таасир этет."
 
 msgid "Default category deleted."
-msgstr "Default category deleted."
+msgstr "Негизги категория өчүрүлдү."
 
 msgid "It disappears for every user. Categories in use cannot be deleted."
-msgstr "It disappears for every user. Categories in use cannot be deleted."
+msgstr "Ал бардык колдонуучулардан жоголот. Колдонулуп жаткан категорияларды өчүрүүгө болбойт."
 
 msgid "Budget for %(category)s saved."
-msgstr "Budget for %(category)s saved."
+msgstr "«%(category)s» бюджети сакталды."
 
 msgid "Budget deleted. Your transactions were not changed."
-msgstr "Budget deleted. Your transactions were not changed."
+msgstr "Бюджет өчүрүлдү. Операцияларыңыз өзгөргөн жок."
 
 msgid "Only the spending limit is removed; transactions stay."
-msgstr "Only the spending limit is removed; transactions stay."
+msgstr "Чыгым лимити гана өчүрүлөт; операциялар калат."
 
 msgid "Welcome, %(name)s! We created a “Wallet” cash account in %(currency)s to get you started."
-msgstr "Welcome, %(name)s! We created a “Wallet” cash account in %(currency)s to get you started."
+msgstr "Кош келиңиз, %(name)s! Баштоо үчүн %(currency)s валютасында «Wallet» накталай эсебин түздүк."
 
 msgid "Welcome back, %(name)s!"
-msgstr "Welcome back, %(name)s!"
+msgstr "Кайра кош келиңиз, %(name)s!"
 
 msgid "Rent & Housing"
 msgstr "Rent & Housing"
