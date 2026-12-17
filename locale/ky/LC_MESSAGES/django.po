@@ -1286,25 +1286,25 @@ msgid "General"
 msgstr "Жалпы"
 
 msgid "Type a currency code or name"
-msgstr "Type a currency code or name"
+msgstr "Валютанын кодун же аталышын жазыңыз"
 
 msgid "No matching currencies"
-msgstr "No matching currencies"
+msgstr "Дал келген валюта жок"
 
 msgid "Choose a currency from the matching options."
-msgstr "Choose a currency from the matching options."
+msgstr "Дал келген варианттардан валюта тандаңыз."
 
 msgid "Auto-converts to %(amount)s (1 %(from)s = %(rate)s %(to)s)"
-msgstr "Auto-converts to %(amount)s (1 %(from)s = %(rate)s %(to)s)"
+msgstr "Автоматтык түрдө %(amount)s болуп которулат (1 %(from)s = %(rate)s %(to)s)"
 
 msgid "Auto-converts to %(amount)s on %(account)s (1 %(from)s = %(rate)s %(to)s)"
-msgstr "Auto-converts to %(amount)s on %(account)s (1 %(from)s = %(rate)s %(to)s)"
+msgstr "«%(account)s» эсебине автоматтык түрдө %(amount)s болуп которулат (1 %(from)s = %(rate)s %(to)s)"
 
 msgid "Will auto-convert from %(from)s to %(to)s (1 %(from)s = %(rate)s %(to)s)"
-msgstr "Will auto-convert from %(from)s to %(to)s (1 %(from)s = %(rate)s %(to)s)"
+msgstr "%(from)s валютасынан %(to)s валютасына автоматтык түрдө которулат (1 %(from)s = %(rate)s %(to)s)"
 
 msgid "Will auto-convert from %(from)s to %(to)s on %(account)s (1 %(from)s = %(rate)s %(to)s)"
-msgstr "Will auto-convert from %(from)s to %(to)s on %(account)s (1 %(from)s = %(rate)s %(to)s)"
+msgstr "%(from)s валютасынан %(to)s валютасына «%(account)s» эсебине автоматтык түрдө которулат (1 %(from)s = %(rate)s %(to)s)"
 
 msgid "M j"
 msgstr "M j"

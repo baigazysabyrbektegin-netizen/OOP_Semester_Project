@@ -310,3 +310,9 @@ class KyrgyzPageTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         self.record("9.00", category=self.eating_out)
         self.assertContains(self.client.get(reverse("dashboard")), "Кафе жана ресторандар")
         self.assertContains(self.client.get(reverse("category-create")), "Үй жаныбарлары")
+
+    def test_javascript_text(self):
+        response = self.client.get(reverse("transaction-create"))
+        strings = response.context["JS_STRINGS"]
+        self.assertEqual(strings["noCurrencies"], "Дал келген валюта жок")
+        self.assertEqual(strings["currencyPlaceholder"], "Валютанын кодун же аталышын жазыңыз")
