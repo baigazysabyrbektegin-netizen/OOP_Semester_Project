@@ -1,4 +1,4 @@
-"""The interface can be switched between English and Russian."""
+"""The interface can be switched between English, Russian and Kyrgyz."""
 
 from django.conf import settings
 from django.test import TestCase
@@ -24,6 +24,7 @@ class LanguageSwitchTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         response = self.client.get(reverse("home"))
         self.assertContains(response, '<html lang="en">')
         self.assertContains(response, 'value="ru"')
+        self.assertContains(response, 'value="ky"')
 
     def test_switching_to_russian_is_remembered(self):
         response = self.switch_to("ru", next_url=reverse("login"))
@@ -38,6 +39,15 @@ class LanguageSwitchTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         response = self.client.get(reverse("home"), HTTP_ACCEPT_LANGUAGE="ru-RU,ru;q=0.9")
         self.assertContains(response, '<html lang="ru">')
 
+    def test_switching_to_kyrgyz_is_remembered(self):
+        response = self.switch_to("ky", next_url=reverse("login"))
+        self.assertRedirects(response, reverse("login"), fetch_redirect_response=False)
+        self.assertEqual(self.client.cookies[settings.LANGUAGE_COOKIE_NAME].value, "ky")
+        page = self.client.get(reverse("login"))
+        self.assertContains(page, '<html lang="ky">')
+        self.assertContains(page, 'aria-label="Тил"')
+
+
     def test_switch_is_shown_in_settings(self):
         self.client.force_login(self.user)
         response = self.client.get(reverse("settings"))
@@ -49,11 +59,31 @@ class LanguageSwitchTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         response = self.client.get(reverse("home"))
         self.assertContains(response, 'title="English"')
         self.assertContains(response, 'title="Русский"')
+        self.assertContains(response, 'title="Кыргызча"')
 
     def test_unknown_language_is_ignored(self):
         self.switch_to("xx")
         response = self.client.get(reverse("home"))
         self.assertContains(response, '<html lang="en">')
+
+
+class KyrgyzPublicPageTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
+    def setUp(self):
+        super().setUp()
+        self.client.cookies[settings.LANGUAGE_COOKIE_NAME] = "ky"
+
+    def test_landing_page(self):
+        response = self.client.get(reverse("home"))
+        self.assertContains(response, '<html lang="ky">')
+        self.assertContains(response, "Жеке чыгымдар китеби")
+        self.assertContains(response, "Айлык бюджеттер")
+
+    def test_settings_page(self):
+        self.client.force_login(self.user)
+        response = self.client.get(reverse("settings"))
+        self.assertContains(response, "Жөндөөлөр")
+        self.assertContains(response, "Тандоо параметрлери")
+        self.assertContains(response, "Караңгы режим")
 
 
 class RussianPublicPageTests(ResetLanguageMixin, TestCase):
@@ -219,3 +249,80 @@ class RussianPageTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
         with translation.override("ru"):
             text = template.render(Context({"day": date(2026, 12, 16)}))
         self.assertEqual(text, "16 дек 2026 | Среда, 16 декабря 2026")
+
+
+class KyrgyzPageTests(ResetLanguageMixin, TrackerTestMixin, TestCase):
+    """Pages, forms and messages are in Kyrgyz once Kyrgyz is chosen."""
+
+    def setUp(self):
+        super().setUp()
+        self.client.force_login(self.user)
+        self.client.cookies[settings.LANGUAGE_COOKIE_NAME] = "ky"
+
+    def test_page_text(self):
+        self.assertContains(self.client.get(reverse("budget-list")), "Категория үчүн чыгым лимитин коюп")
+        self.assertContains(self.client.get(reverse("category-list")), "Негизги категориялар баарына жалпы.")
+        self.assertContains(self.client.get(reverse("account-list")), "Ар бир эсеп түрүнүн өзүнүн чыгым эрежеси бар.")
+        self.client.force_login(self.staff)
+        admin_page = self.client.get(reverse("manage-dashboard"))
+        self.assertContains(admin_page, "Колдонуучулар")
+        self.assertNotContains(admin_page, "Open Django admin")
+
+    def test_form_labels_and_errors(self):
+        response = self.client.post(
+            reverse("account-create"),
+            {"name": "Wallet", "kind": "cash", "currency": "USD", "credit_limit": "0", "opening_balance": "0"},
+        )
+        self.assertContains(response, "Баштапкы баланс")
+        self.assertContains(response, "Сизде мындай аталыштагы эсеп мурунтан эле бар.")
+        listing = self.client.get(reverse("transaction-list"), {"min_amount": "5", "max_amount": "1"})
+        self.assertContains(listing, "Адегенде жаңылары")
+        self.assertContains(listing, "Максимум минимумдан чоң болушу керек.")
+
+    def test_business_rule_and_view_messages(self):
+        from tracker.models import Budget
+
+        self.make_budget("50.00", policy=Budget.Policy.STRICT)
+        with translation.override("ky"):
+            warning = self.make_budget("10.00", category=self.eating_out).get_policy().evaluate(D("25.00"))
+            strict = Budget.objects.get(category=self.groceries).get_policy().evaluate(D("80.00"))
+        self.assertIn("ашып кеттиңиз", warning.message)
+        self.assertIn("Сактоо үчүн себебин жазыңыз.", strict.message)
+
+        response = self.client.post(
+            reverse("transaction-create"),
+            {
+                "kind": "expense", "amount": "5.00", "currency": "USD", "description": "Tea",
+                "category": self.eating_out.pk, "account": self.bank.pk, "date": self.today.isoformat(),
+            },
+            follow=True,
+        )
+        self.assertContains(response, "Жазылды: Чыгым")
+
+    def test_default_categories_and_icons(self):
+        from tracker.models import Category
+
+        own = Category.objects.create(owner=self.user, name="Eating Out", kind="expense")
+        with translation.override("ky"):
+            self.assertEqual(self.eating_out.display_name, "Кафе жана ресторандар")
+            self.assertEqual(str(self.salary), "Айлык акы")
+            self.assertEqual(own.display_name, "Eating Out")  # a user's own name is kept as typed
+        self.record("9.00", category=self.eating_out)
+        self.assertContains(self.client.get(reverse("dashboard")), "Кафе жана ресторандар")
+        self.assertContains(self.client.get(reverse("category-create")), "Үй жаныбарлары")
+
+    def test_javascript_text(self):
+        response = self.client.get(reverse("transaction-create"))
+        strings = response.context["JS_STRINGS"]
+        self.assertEqual(strings["noCurrencies"], "Дал келген валюта жок")
+        self.assertEqual(strings["currencyPlaceholder"], "Валютанын кодун же аталышын жазыңыз")
+
+    def test_dates_use_kyrgyz_formats(self):
+        from datetime import date
+
+        from django.template import Context, Template
+
+        template = Template('{% load i18n %}{{ day|date:_("M j, Y") }} | {{ day|date:_("l, F j, Y") }}')
+        with translation.override("ky"):
+            text = template.render(Context({"day": date(2026, 12, 16)}))
+        self.assertEqual(text, "16 Дек 2026 | Шаршемби, 16 Декабрь 2026 ж.")

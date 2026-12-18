@@ -68,6 +68,17 @@ class PoCatalogTests(SimpleTestCase):
             PoCatalog.parse('msgid "A"\nmsgstr nonsense\n')
         self.assertEqual(ctx.exception.line_number, 2)
 
+    def test_finds_translations_that_are_still_english(self):
+        catalog = PoCatalog.parse(
+            'msgid "Save"\nmsgstr "Save"\n\n'
+            'msgid "%(code)s"\nmsgstr "%(code)s"\n\n'
+            '#, same-as-source\nmsgid "BudgetWise"\nmsgstr "BudgetWise"\n\n'
+            'msgid "%(n)s set"\nmsgid_plural "%(n)s sets"\nmsgstr[0] "%(n)s set"\nmsgstr[1] "%(n)s sets"\n\n'
+            'msgid "Back"\nmsgstr "Артка"\n'
+        )
+        # Placeholders only, or explicitly marked, do not count.
+        self.assertEqual([e.msgid for e in catalog.copied_from_source()], ["Save", "%(n)s set"])
+
 
 class MoWriterTests(SimpleTestCase):
     """The compiled bytes must be readable by Python's own gettext module."""
@@ -136,7 +147,16 @@ class MessageExtractorTests(SimpleTestCase):
 
 
 class ProjectCatalogTests(SimpleTestCase):
-    """Every string marked for translation in the project must have a Russian translation."""
+    """Every string marked for translation must have a real Russian and Kyrgyz translation."""
+
+    def test_kyrgyz_catalogue_is_complete(self):
+        from django.conf import settings
+
+        from tracker.management.commands.compile_translations import project_extractor
+
+        catalog = PoCatalog.from_file(settings.BASE_DIR / "locale/ky/LC_MESSAGES/django.po")
+        missing = [f"{m.msgid!r} ({m.source})" for m in project_extractor().missing_from(catalog)]
+        self.assertEqual(missing, [], "Untranslated strings:\n" + "\n".join(missing))
 
     def test_russian_catalogue_is_complete(self):
         from django.conf import settings
@@ -147,6 +167,17 @@ class ProjectCatalogTests(SimpleTestCase):
         missing = [f"{m.msgid!r} ({m.source})" for m in project_extractor().missing_from(catalog)]
         self.assertEqual(missing, [], "Untranslated strings:\n" + "\n".join(missing))
 
+    def test_no_translation_is_still_english(self):
+        from django.conf import settings
+
+        for language, _name in settings.LANGUAGES:
+            po_path = settings.BASE_DIR / f"locale/{language}/LC_MESSAGES/django.po"
+            if not po_path.exists():
+                continue
+            with self.subTest(language=language):
+                copied = [repr(e.msgid) for e in PoCatalog.from_file(po_path).copied_from_source()]
+                self.assertEqual(copied, [], "Still in English:\n" + "\n".join(copied))
+
     def test_compiled_file_is_up_to_date(self):
         from django.conf import settings
 
@@ -156,4 +187,15 @@ class ProjectCatalogTests(SimpleTestCase):
             po_path.with_suffix(".mo").read_bytes(),
             expected,
             "django.mo is out of date: run 'python manage.py compile_translations'.",
+        )
+
+    def test_kyrgyz_compiled_file_is_up_to_date(self):
+        from django.conf import settings
+
+        po_path = settings.BASE_DIR / "locale/ky/LC_MESSAGES/django.po"
+        expected = MoWriter(PoCatalog.from_file(po_path)).to_bytes()
+        self.assertEqual(
+            po_path.with_suffix(".mo").read_bytes(),
+            expected,
+            "Kyrgyz django.mo is out of date: run 'python manage.py compile_translations'.",
         )

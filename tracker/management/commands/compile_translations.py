@@ -4,7 +4,8 @@ A pure-Python stand-in for Django's ``compilemessages`` (which needs GNU
 gettext's ``msgfmt``). Run it after editing ``locale/*/LC_MESSAGES/django.po``.
 
 ``--check`` also lists every string marked for translation in the templates
-and Python code that has no translation yet, and fails if there are any.
+and Python code that has no translation yet, and every entry whose
+translation is only the English text copied over, and fails if there are any.
 """
 
 from pathlib import Path
@@ -37,7 +38,7 @@ class Command(BaseCommand):
         parser.add_argument(
             "--check",
             action="store_true",
-            help="Also fail if a string marked for translation has no translation.",
+            help="Also fail if a marked string has no translation or is still in English.",
         )
 
     def handle(self, *args, **options):
@@ -63,5 +64,13 @@ class Command(BaseCommand):
         missing = project_extractor().missing_from(catalog)
         for message in missing:
             self.stderr.write(f"  missing: {message.msgid!r}  ({message.source})")
+        copied = catalog.copied_from_source()
+        for entry in copied:
+            self.stderr.write(f"  still English: {entry.msgid!r}")
+        problems = []
         if missing:
-            raise CommandError(f"{po_path}: {len(missing)} marked string(s) have no translation.")
+            problems.append(f"{len(missing)} marked string(s) have no translation")
+        if copied:
+            problems.append(f"{len(copied)} translation(s) are still the English text")
+        if problems:
+            raise CommandError(f"{po_path}: {'; '.join(problems)}.")

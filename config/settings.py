@@ -132,12 +132,13 @@ LOGIN_REDIRECT_URL = "dashboard"
 LOGOUT_REDIRECT_URL = "home"
 
 # --- Internationalisation --------------------------------------------------
-# The interface is available in English (default) and Russian. Users switch
-# with the EN / RU control; the choice is remembered in a cookie.
+# The interface is available in English (default), Russian and Kyrgyz. Users
+# switch with the EN / RU / KY control; the choice is remembered in a cookie.
 LANGUAGE_CODE = "en"
 LANGUAGES = [
     ("en", "English"),
     ("ru", "Русский"),
+    ("ky", "Кыргызча"),
 ]
 LOCALE_PATHS = [BASE_DIR / "locale"]
 TIME_ZONE = os.environ.get("DJANGO_TIME_ZONE", "UTC")

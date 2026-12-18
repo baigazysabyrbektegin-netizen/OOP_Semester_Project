@@ -4,11 +4,10 @@
     <strong>{{ c.display_name }}</strong>
     <small class="muted">{% if c.is_default %}{% translate "Default" %}{% else %}{% translate "Yours" %}{% endif %} · {% blocktranslate count counter=c.txn_count %}{{ counter }} transaction{% plural %}{{ counter }} transactions{% endblocktranslate %}</small>
   </span>
-  <span class="row-actions">
-    {% with ckey=c.pk|stringformat:"s" %}{% include "includes/liquid_heart.html" with heart_key="cat-"|add:ckey extra_class="liquid-heart-sm" %}{% endwith %}
-    {% if c.is_default %}
-      <span class="badge badge-muted" title="{% translate "Managed by administrators" %}">{% icon "lock" 12 %} {% translate "Shared" %}</span>
-    {% else %}
+  {% if c.is_default %}
+    <span class="badge badge-muted" title="{% translate "Managed by administrators" %}">{% icon "lock" 12 %} {% translate "Default" %}</span>
+  {% else %}
+    <span class="row-actions">
       <a class="icon-btn icon-btn-sm" href="{% url 'category-update' c.pk %}" aria-label="{% blocktranslate with name=c.display_name %}Edit {{ name }}{% endblocktranslate %}">{% icon "edit" 16 %}</a>
       <a class="icon-btn icon-btn-sm danger" href="{% url 'category-delete' c.pk %}" aria-label="{% blocktranslate with name=c.display_name %}Delete {{ name }}{% endblocktranslate %}">{% icon "trash" 16 %}</a>
     {% endif %}
